@@ -27,3 +27,13 @@ python curate_stack.py
 - 新規プロジェクトの着手日は、ファイル時刻ではなく **Git 初回コミット日** を採用します（コピーでファイル時刻が実態より古くなるため）。
 - 説明文は READMEの転記ではなく **中立表現で書き起こします**（社内サーバー名・DB名・アカウントID・個人ハンドル・社内組織名を含めない）。
 - `index.html` の `rawProjects` は `json.dumps(curated_analysis.json, ensure_ascii=False)` と完全一致する埋め込みです。更新時は丸ごと再生成し、`skill_capability_map.html` は `index.html` と同一内容に保ちます。
+
+## 更新履歴
+
+- **2026-11-30**: 59プロジェクト / 1,670コミット / 14言語に更新。
+  - コミット数・最終更新日: myDB, QuickFolderSize, genka-keisan, auto-window, gleam, Spring-boot（ローカル HEAD 基準）、dramlog-bar（GitHub API 基準）。
+  - gleam: `start_date` が `1970-01-01` になっていた不具合を Git 初回コミット日 `2026-09-28` に修正。Web GUI（mist + wisp）化を説明文に反映。
+  - 新規: `kotolin-chat`（Kotlin / Ktor 3 / Compose Multiplatform。コミット前のため commit_count=0、着手日はフォルダ作成日）。言語に Kotlin を追加。
+  - 対象外: `rikonico`（サイトレビュー用メモのみで開発プロジェクトではない）。
+  - 注意: コミット数は `git log`（HEAD）で数える。`--all` だと Cline のチェックポイント ref まで数えて過大になる（例: gleam 15 → 214）。
+  - production-plan-laravel / production-plan-go はローカル・GitHub（maktak-105）とも所在が確認できず、前回値を維持。

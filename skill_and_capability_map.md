@@ -1,7 +1,7 @@
 # 🚀 半年間のスキル習得＆「できるようになったこと」ケイパビリティマップ
 
 > **対象期間**: 2026年3月〜11月（本格開始の5月以降を中心とする約8ヶ月間）  
-> **開発規模**: 全58プロジェクト / 総コミット数 1,600+ / 13言語 / 自宅NAS・インフラ〜低レイヤ〜クラウド公開まで全方位網羅
+> **開発規模**: 全59プロジェクト / 総コミット数 1,650+ / 14言語 / 自宅NAS・インフラ〜低レイヤ〜クラウド公開まで全方位網羅
 
 ---
 
@@ -124,6 +124,7 @@ mindmap
 | **ローカルLLM環境の最適化・拡張ハック**<br>OllamaやComfyUI、VSCode拡張機能（Continue）の内部スタイル崩れをCSS注入・PowerShellパッチで自力修復 | Ollama, ComfyUI, VSCode拡張内部解析, CSS injection, PowerShell | [project-LLM](#project-LLM), [LLM-manage](#LLM-manage) |
 | **次世代言語（Rust / Gleam）の検証と導入**<br>Erlang/BEAM仮想マシンで動く関数型言語Gleamの検証や、Rustによるバックエンド高速化 | Rust (Cargo), Gleam, 関数型プログラミング | [myerp/erp-backend-rs](#myerp/erp-backend-rs), [gleam](#gleam) |
 | **昇格面接・キャリア支援AIの設計**<br>職能資格基準とSTAR法（状況・課題・行動・結果）に沿った行動振り返りAIエージェントの設計 | 人事評価ロジック, STAR法モデリング, プロンプト設計 | [AI_mensetsu](#AI_mensetsu), [shokaku-2026](#shokaku-2026) |
+| **会話で業務システムを操作する汎用会話エンジン**<br>自然な会話から業務意図を読み取り、照会は即時実行、更新は確認カードで利用者が承認した場合だけ業務システム側で実行する、他システムへ組み込み可能なエンジンを実装 | Kotlin, Ktor 3, Compose Multiplatform, LLM Tool Calling, Human-in-the-loop確認設計 | [kotolin-chat](#kotolin-chat) |
 
 ---
 

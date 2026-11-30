@@ -36,8 +36,8 @@
     "name": "myDB",
     "start_month": "2026-04",
     "start_date": "2026-04-06",
-    "latest_date": "2026-07-23",
-    "commit_count": 28,
+    "latest_date": "2026-11-25",
+    "commit_count": 32,
     "languages": [
       "Python",
       "TypeScript"
@@ -121,8 +121,8 @@
     "name": "QuickFolderSize",
     "start_month": "2026-05",
     "start_date": "2026-05-29",
-    "latest_date": "2026-09-24",
-    "commit_count": 43,
+    "latest_date": "2026-11-26",
+    "commit_count": 51,
     "languages": [
       "C++",
       "JavaScript",
@@ -385,8 +385,8 @@
     "name": "genka-keisan",
     "start_month": "2023-10",
     "start_date": "2023-10-20",
-    "latest_date": "2026-11-24",
-    "commit_count": 39,
+    "latest_date": "2026-11-27",
+    "commit_count": 56,
     "languages": [
       "JavaScript",
       "Python",
@@ -694,8 +694,8 @@
     "name": "auto-window",
     "start_month": "2026-09",
     "start_date": "2026-09-04",
-    "latest_date": "2026-11-17",
-    "commit_count": 17,
+    "latest_date": "2026-11-27",
+    "commit_count": 29,
     "languages": [
       "JavaScript",
       "Python"
@@ -869,10 +869,10 @@
   },
   {
     "name": "gleam",
-    "start_month": "1970-01",
-    "start_date": "1970-01-01",
-    "latest_date": "2026-10-06",
-    "commit_count": 5,
+    "start_month": "2026-09",
+    "start_date": "2026-09-28",
+    "latest_date": "2026-11-30",
+    "commit_count": 15,
     "languages": [
       "Gleam",
       "JavaScript"
@@ -885,10 +885,10 @@
       "SQLite"
     ],
     "tools_infra": [],
-    "desc": "Erlang BEAM仮想マシン上で動作する新世代型安全言語Gleamによる高並行死活監視CLI。",
+    "desc": "Erlang BEAM仮想マシン上で動作する型安全言語Gleamによる高並行死活監視ツール。mist + wisp のWeb GUIで監視結果を行単位にリアルタイム表示し、社内サーバーへ配備。",
     "display_month": "2026-09",
-    "desc_ja": "Erlang BEAM仮想マシン上で動作する新世代型安全言語Gleamによる高並行死活監視CLI。",
-    "desc_en": "Concurrent health-check CLI built with Gleam on the Erlang BEAM virtual machine."
+    "desc_ja": "Erlang BEAM仮想マシン上で動作する型安全言語Gleamによる高並行死活監視ツール。mist + wisp のWeb GUIで監視結果を行単位にリアルタイム表示し、社内サーバーへ配備。",
+    "desc_en": "High-concurrency health monitoring tool in type-safe Gleam on the Erlang BEAM VM, with a mist + wisp web GUI showing per-row check status in real time, deployed on an internal server."
   },
   {
     "name": "panzer-front",
@@ -1219,8 +1219,8 @@
     "name": "Spring-boot",
     "start_month": "2026-11",
     "start_date": "2026-11-18",
-    "latest_date": "2026-11-24",
-    "commit_count": 5,
+    "latest_date": "2026-11-26",
+    "commit_count": 9,
     "languages": [
       "Java",
       "PowerShell"
@@ -1351,8 +1351,8 @@
     "name": "dramlog-bar",
     "start_month": "2026-11",
     "start_date": "2026-11-08",
-    "latest_date": "2026-11-21",
-    "commit_count": 20,
+    "latest_date": "2026-11-30",
+    "commit_count": 28,
     "languages": [
       "TypeScript",
       "JavaScript"
@@ -1433,5 +1433,33 @@
     "display_month": "2026-11",
     "desc_ja": "同一PostgreSQL DBを共有する生産計画システムの Go + React 19 / TypeScript 単一バイナリ再実装。セキュリティ自動監視・お知らせバナー・管理者専用状況画面を搭載。",
     "desc_en": "Single-binary Go + React 19 / TypeScript reimplementation of the production planning system sharing the same PostgreSQL DB, featuring automated security monitoring and admin status console."
+  },
+  {
+    "name": "kotolin-chat",
+    "start_month": "2026-11",
+    "start_date": "2026-11-30",
+    "latest_date": "2026-11-30",
+    "commit_count": 0,
+    "languages": [
+      "Kotlin"
+    ],
+    "frontend": [
+      "Compose Multiplatform (Desktop)"
+    ],
+    "backend": [
+      "Ktor 3 (Netty)"
+    ],
+    "database": [
+      "SQLite"
+    ],
+    "tools_infra": [
+      "Gradle (Kotlin DSL)",
+      "LLM API (OpenAI/Claude/Gemini/Ollama)",
+      "Tool Calling / Human-in-the-loop Confirmation"
+    ],
+    "desc": "会話で業務システムを操作する汎用会話エンジン（Kotlin）。照会は即時実行、更新は確認カードで承認後のみ業務システム側で実行。Ktor + SQLite の在庫・発注サンプルと Compose Multiplatform デスクトップアプリ付き。",
+    "display_month": "2026-11",
+    "desc_ja": "会話で業務システムを操作する汎用会話エンジン（Kotlin）。照会は即時実行、更新は確認カードで承認後のみ業務システム側で実行。Ktor + SQLite の在庫・発注サンプルと Compose Multiplatform デスクトップアプリ付き。",
+    "desc_en": "General-purpose conversational engine (Kotlin) for operating business systems by chat: reads run immediately, writes run on the business system only after user approval via a confirmation card. Includes a Ktor + SQLite inventory/order sample and a Compose Multiplatform desktop app."
   }
 ]
