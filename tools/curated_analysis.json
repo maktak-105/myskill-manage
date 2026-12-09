@@ -201,8 +201,8 @@
     "name": "QuickMarkPDF",
     "start_month": "2018-05",
     "start_date": "2018-05-15",
-    "latest_date": "2026-11-23",
-    "commit_count": 128,
+    "latest_date": "2026-12-02",
+    "commit_count": 131,
     "languages": [
       "C++",
       "JavaScript",
@@ -385,8 +385,8 @@
     "name": "genka-keisan",
     "start_month": "2023-10",
     "start_date": "2023-10-20",
-    "latest_date": "2026-11-27",
-    "commit_count": 56,
+    "latest_date": "2026-12-09",
+    "commit_count": 58,
     "languages": [
       "JavaScript",
       "Python",
@@ -853,8 +853,8 @@
     "name": "LLM-manage",
     "start_month": "2026-09",
     "start_date": "2026-09-29",
-    "latest_date": "2026-09-30",
-    "commit_count": 7,
+    "latest_date": "2026-12-07",
+    "commit_count": 8,
     "languages": [],
     "frontend": [],
     "backend": [],
@@ -871,8 +871,8 @@
     "name": "gleam",
     "start_month": "2026-09",
     "start_date": "2026-09-28",
-    "latest_date": "2026-11-30",
-    "commit_count": 15,
+    "latest_date": "2026-12-09",
+    "commit_count": 21,
     "languages": [
       "Gleam",
       "JavaScript"
@@ -979,8 +979,8 @@
     "name": "chumonsho-2seikan",
     "start_month": "2026-10",
     "start_date": "2026-10-12",
-    "latest_date": "2026-11-19",
-    "commit_count": 105,
+    "latest_date": "2026-12-09",
+    "commit_count": 114,
     "languages": [
       "JavaScript",
       "Python",
@@ -1035,8 +1035,8 @@
     "name": "bunai-server",
     "start_month": "2026-10",
     "start_date": "2026-10-06",
-    "latest_date": "2026-11-24",
-    "commit_count": 8,
+    "latest_date": "2026-12-09",
+    "commit_count": 9,
     "languages": [],
     "frontend": [],
     "backend": [],
@@ -1194,8 +1194,8 @@
     "name": "QuickNetScan",
     "start_month": "2026-11",
     "start_date": "2026-11-17",
-    "latest_date": "2026-11-18",
-    "commit_count": 4,
+    "latest_date": "2026-12-09",
+    "commit_count": 5,
     "languages": [
       "C++",
       "Go",
@@ -1351,7 +1351,7 @@
     "name": "dramlog-bar",
     "start_month": "2026-11",
     "start_date": "2026-11-08",
-    "latest_date": "2026-11-30",
+    "latest_date": "2026-12-09",
     "commit_count": 28,
     "languages": [
       "TypeScript",
@@ -1408,8 +1408,8 @@
     "name": "production-plan-go",
     "start_month": "2026-11",
     "start_date": "2026-11-20",
-    "latest_date": "2026-11-20",
-    "commit_count": 3,
+    "latest_date": "2026-12-09",
+    "commit_count": 6,
     "languages": [
       "Go",
       "TypeScript"
@@ -1439,7 +1439,7 @@
     "start_month": "2026-11",
     "start_date": "2026-11-30",
     "latest_date": "2026-11-30",
-    "commit_count": 0,
+    "commit_count": 2,
     "languages": [
       "Kotlin"
     ],
@@ -1461,5 +1461,99 @@
     "display_month": "2026-11",
     "desc_ja": "会話で業務システムを操作する汎用会話エンジン（Kotlin）。照会は即時実行、更新は確認カードで承認後のみ業務システム側で実行。Ktor + SQLite の在庫・発注サンプルと Compose Multiplatform デスクトップアプリ付き。",
     "desc_en": "General-purpose conversational engine (Kotlin) for operating business systems by chat: reads run immediately, writes run on the business system only after user approval via a confirmation card. Includes a Ktor + SQLite inventory/order sample and a Compose Multiplatform desktop app."
+  },
+  {
+    "name": "QuickM2H",
+    "start_month": "2026-12",
+    "start_date": "2026-12-01",
+    "latest_date": "2026-12-01",
+    "commit_count": 2,
+    "languages": [
+      "Zig",
+      "C++",
+      "PowerShell"
+    ],
+    "frontend": [
+      "WebView2 (Desktop GUI)",
+      "HTML5/CSS3/Vanilla JS"
+    ],
+    "backend": [
+      "Zig 0.17 Core"
+    ],
+    "database": [],
+    "tools_infra": [
+      "Win32 API / Windows Native",
+      "LLVM / clang-cl"
+    ],
+    "desc": "Zig 0.17の高速Markdown変換コアとC++ (Win32) / WebView2を組み合わせた、Windows向けリアルタイムプレビュー付きMarkdown→HTMLデスクトップアプリ。",
+    "display_month": "2026-12",
+    "desc_ja": "Zig 0.17の高速Markdown変換コアとC++ (Win32) / WebView2を組み合わせた、Windows向けリアルタイムプレビュー付きMarkdown→HTMLデスクトップアプリ。",
+    "desc_en": "Windows Markdown-to-HTML desktop editor and real-time previewer combining a high-speed Zig 0.17 conversion core with a C++ Win32 / WebView2 host."
+  },
+  {
+    "name": "shisaku-clone",
+    "start_month": "2026-12",
+    "start_date": "2026-12-08",
+    "latest_date": "2026-12-09",
+    "commit_count": 10,
+    "languages": [
+      "Go",
+      "TypeScript",
+      "Python",
+      "SQL"
+    ],
+    "frontend": [
+      "React 19",
+      "Vite 6",
+      "Tailwind CSS v4",
+      "TanStack Table / Virtual / Query",
+      "Zustand",
+      "ECharts 6"
+    ],
+    "backend": [
+      "Go 1.27",
+      "Huma v2 (OpenAPI 3.1)",
+      "Chi"
+    ],
+    "database": [
+      "SQL Server (go-mssqldb / 4層読取専用防御)"
+    ],
+    "tools_infra": [
+      "SWF仕様自動抽出 (108画面メタデータ)",
+      "静的SQL検査ガード"
+    ],
+    "desc": "レガシー Adobe AIR / Flex 基幹システムを Go 1.27 (Huma v2/Chi) + React 19 + TanStack Virtual で再構築した次世代モダナイゼーション。4層防御による完全読取専用SQL Server接続、SWFからの108画面仕様自動抽出、6,000万行超テーブルの索引ガード付き高速照会を実現。",
+    "display_month": "2026-12",
+    "desc_ja": "レガシー Adobe AIR / Flex 基幹システムを Go 1.27 (Huma v2/Chi) + React 19 + TanStack Virtual で再構築した次世代モダナイゼーション。4層防御による完全読取専用SQL Server接続、SWFからの108画面仕様自動抽出、6,000万行超テーブルの索引ガード付き高速照会を実現。",
+    "desc_en": "Next-gen modernization of a legacy Adobe AIR/Flex enterprise system using Go 1.27 (Huma v2/Chi), React 19, and TanStack Virtual. Features 4-layer read-only SQL Server protection, automated spec extraction of 108 screens from SWF, and indexed high-speed querying over 60M+ rows."
+  },
+  {
+    "name": "kako-denpyo",
+    "start_month": "2026-12",
+    "start_date": "2026-12-08",
+    "latest_date": "2026-12-08",
+    "commit_count": 2,
+    "languages": [
+      "Python",
+      "PowerShell",
+      "SQL"
+    ],
+    "frontend": [
+      "HTML5/CSS3/Vanilla JS"
+    ],
+    "backend": [
+      "FastAPI"
+    ],
+    "database": [
+      "PostgreSQL"
+    ],
+    "tools_infra": [
+      "夜間自動取込バッチ (PowerShell)",
+      "Excel検証・正規化 (xlrd)"
+    ],
+    "desc": "月次Excel伝票（.xls/.xlsx）を自動検証・PostgreSQL正規化し、夜間自動同期とWeb UIからの高速検索を実現した過去伝票検索システム。",
+    "display_month": "2026-12",
+    "desc_ja": "月次Excel伝票（.xls/.xlsx）を自動検証・PostgreSQL正規化し、夜間自動同期とWeb UIからの高速検索を実現した過去伝票検索システム。",
+    "desc_en": "Historical voucher search web system that validates and normalizes monthly Excel spreadsheets (.xls/.xlsx) into PostgreSQL via nightly PowerShell sync and FastAPI."
   }
 ]
