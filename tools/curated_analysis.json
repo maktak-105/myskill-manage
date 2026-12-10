@@ -1531,10 +1531,10 @@
     "name": "kako-denpyo",
     "start_month": "2026-12",
     "start_date": "2026-12-08",
-    "latest_date": "2026-12-08",
-    "commit_count": 2,
+    "latest_date": "2026-12-10",
+    "commit_count": 4,
     "languages": [
-      "Python",
+      "Rust",
       "PowerShell",
       "SQL"
     ],
@@ -1542,18 +1542,21 @@
       "HTML5/CSS3/Vanilla JS"
     ],
     "backend": [
-      "FastAPI"
+      "Axum 0.8 (Rust)",
+      "Tokio"
     ],
     "database": [
-      "PostgreSQL"
+      "DuckDB 1.1 (Bundled)"
     ],
     "tools_infra": [
-      "夜間自動取込バッチ (PowerShell)",
-      "Excel検証・正規化 (xlrd)"
+      "calamine (Excel高速パース)",
+      "Rayon (並列処理)",
+      "単一バイナリ / 無停止リロード切替",
+      "夜間自動取込 (PowerShell)"
     ],
-    "desc": "月次Excel伝票（.xls/.xlsx）を自動検証・PostgreSQL正規化し、夜間自動同期とWeb UIからの高速検索を実現した過去伝票検索システム。",
+    "desc": "月次Excel伝票（.xls/.xlsx）を Rust (Axum 0.8 / calamine / Rayon) ＋ DuckDB 1.1 単一バイナリで並列取込・高速検索する過去伝票検索システム（旧Python/PG版から刷新、世代ファイル＋無停止リロード対応）。",
     "display_month": "2026-12",
-    "desc_ja": "月次Excel伝票（.xls/.xlsx）を自動検証・PostgreSQL正規化し、夜間自動同期とWeb UIからの高速検索を実現した過去伝票検索システム。",
-    "desc_en": "Historical voucher search web system that validates and normalizes monthly Excel spreadsheets (.xls/.xlsx) into PostgreSQL via nightly PowerShell sync and FastAPI."
+    "desc_ja": "月次Excel伝票（.xls/.xlsx）を Rust (Axum 0.8 / calamine / Rayon) ＋ DuckDB 1.1 単一バイナリで並列取込・高速検索する過去伝票検索システム（旧Python/PG版から刷新、世代ファイル＋無停止リロード対応）。",
+    "desc_en": "High-speed historical voucher search & importer rebuilt as a single-binary Rust (Axum 0.8 / calamine / Rayon) + DuckDB 1.1 app with parallel Excel ingestion and zero-downtime generation reload."
   }
 ]

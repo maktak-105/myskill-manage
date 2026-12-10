@@ -42,7 +42,7 @@ timeline
 | | **C++** | [QuickImageView](#QuickImageView) (Qt 6), [QuickMarkPDF](#QuickMarkPDF), [QuickFolderSize](#QuickFolderSize), [QuickFileCopy](#QuickFileCopy), [QuickDiskRescue](#QuickDiskRescue)（高速I/O、Win32、メモリ・ポインタ制御） |
 | | **C# (.NET 10)** | [QuickDock](#QuickDock)（Windowsデスクトップ常駐型ドッキングランチャー、WinForms / WPF） |
 | | **TypeScript / JavaScript** | [FieldStyle2026](#FieldStyle2026), [myDB](#myDB), [suuri-chat](#suuri-chat), [SNS Management](#SNS%20Management), [jugo-shoten-web](#jugo-shoten-web), [game-tank](#game-tank) |
-| | **Rust** | [myerp/erp-backend-rs](#myerp/erp-backend-rs)（数理最適化・計算集中型バックエンド） |
+| | **Rust** | [myerp/erp-backend-rs](#myerp/erp-backend-rs)（数理最適化・計算集中型バックエンド）, [kako-denpyo](#kako-denpyo)（Axum 0.8 + DuckDB 1.1 単一バイナリ高速検索） |
 | | **Gleam** | [gleam](#gleam)（BEAM/Erlang仮想マシン上で動作する新世代型安全言語の検証） |
 | | **Go** | [QuickNetScan](#QuickNetScan)（Goroutineによる数百スレッド並行LANスキャン、Go WASM UI、単一EXE配布） |
 | | **Java (JDK 25)** | [Spring-boot](#Spring-boot)（Spring Boot 3.5 + Gradle の参照専用REST API） |
@@ -175,11 +175,11 @@ timeline
 ---
 
 ### 【2026年12月（現在）】Zig 言語導入 ＆ レガシー Adobe AIR/Flex 基幹モダナイゼーション
-- **習得・活用技術**: Zig 0.17 (Markdown変換コア + C++ Win32 / WebView2), Go 1.27 / Huma v2 (OpenAPI 3.1) / Chi, React 19 / Tailwind CSS v4 / TanStack (Table・Virtual・Query) / Zustand / ECharts 6, SQL Server (`go-mssqldb` / 4層読取専用防御), SWF仕様自動抽出 (108画面), PowerShell夜間自動取込
+- **習得・活用技術**: Zig 0.17 (Markdown変換コア + C++ Win32 / WebView2), Go 1.27 / Huma v2 (OpenAPI 3.1) / Chi, React 19 / Tailwind CSS v4 / TanStack (Table・Virtual・Query) / Zustand / ECharts 6, SQL Server (`go-mssqldb` / 4層読取専用防御), SWF仕様自動抽出 (108画面), Rust (Axum 0.8 / Tokio / calamine / Rayon), DuckDB 1.1 (組込列指向DB・無停止世代切替), PowerShell夜間自動取込
 - **主要プロジェクト**:
   - `QuickM2H` (Zig 0.17 変換コア + C++ Win32 / WebView2 による高速 Markdown→HTML エディタ)
   - `shisaku-clone` (Adobe AIR/Flex 基幹システムの Go 1.27 + React 19 モダナイゼーション、4層読取専用防御・108画面仕様自動抽出・6,000万行超高速照会)
-  - `kako-denpyo` (月次Excel伝票の夜間自動取込・検証・PostgreSQL正規化・FastAPI検索システム)
+  - `kako-denpyo` (Rust [Axum 0.8 / calamine / Rayon] ＋ DuckDB 1.1 単一バイナリによる月次Excel並列取込・無停止切替・高速検索システム)
   - `Auto-X` (190コミット到達、NAS自動監視・巡回の継続的機能強化)
 ## 4. 総評・スキルの強み
 
