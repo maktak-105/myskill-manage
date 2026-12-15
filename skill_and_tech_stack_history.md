@@ -1,6 +1,6 @@
 # スキル・習得技術スタック 月別履歴＆層別マトリクス レポート
 
-本レポートは、`manage` ワークスペースおよび関連する全62プロジェクト（`project`、`loop`、`obsidian-claude`、`jugo-shoten-web`等）のソースコード、設定ファイル（`docker-compose.*.yml`、`package.json`、`requirements.txt`、`Cargo.toml`、`*.csproj`、`CMakeLists.txt`、`vercel.json`、`wrangler.jsonc` 等）、Gitコミット履歴、ファイルタイムスタンプを詳細にスキャン・解析し、**2026年3月〜12月（本格開始の5月以降を中心とする約9ヶ月間）のスキル習得・開発履歴** を層別（インフラ・コンテナ、言語、フロントエンド、バックエンド、データベース、AI/RPA/低レイヤ）に体系化したものです。
+本レポートは、`manage` ワークスペースおよび関連する全62プロジェクト（個人開発 `project`、業務系フォルダ、店舗系 `jugo-shoten`、`obsidian-claude`、`jugo-shoten-web` 等）のソースコード、設定ファイル（`docker-compose.*.yml`、`package.json`、`requirements.txt`、`Cargo.toml`、`*.csproj`、`CMakeLists.txt`、`vercel.json`、`wrangler.jsonc` 等）、Gitコミット履歴、ファイルタイムスタンプを詳細にスキャン・解析し、**2026年3月〜12月（本格開始の5月以降を中心とする約9ヶ月間）のスキル習得・開発履歴** を層別（インフラ・コンテナ、言語、フロントエンド、バックエンド、データベース、AI/RPA/低レイヤ）に体系化したものです。
 
 ---
 
@@ -40,11 +40,11 @@ timeline
 | | **GitHub Actions** | [Auto-X](#Auto-X)（最初期のCI/CDクラウド自動化実行から自宅NAS自前インフラへの進化） |
 | **主要言語** | **Python** | [myerp](#myerp), [Auto-X](#Auto-X), [genka-keisan](#genka-keisan), [jinji-db](#jinji-db), [camp](#camp), [udon-db](#udon-db)（バックエンド・自動化・データエンジニアリングの基幹） |
 | | **C++** | [QuickImageView](#QuickImageView) (Qt 6), [QuickMarkPDF](#QuickMarkPDF), [QuickFolderSize](#QuickFolderSize), [QuickFileCopy](#QuickFileCopy), [QuickDiskRescue](#QuickDiskRescue)（高速I/O、Win32、メモリ・ポインタ制御） |
-| | **C# (.NET 10)** | [QuickDock](#QuickDock)（Windowsデスクトップ常駐型ドッキングランチャー、WinForms / WPF） |
+| | **C# (.NET 10)** | [QuickDock](#QuickDock)（Windowsデスクトップ常駐型ドッキングランチャー、WinForms / WPF）, [auto-window](#auto-window)（2026-12 に Python から全面移行。UIA3 / CDP 自動判別の Windows UI 自動化 + MCP サーバー） |
 | | **TypeScript / JavaScript** | [FieldStyle2026](#FieldStyle2026), [myDB](#myDB), [suuri-chat](#suuri-chat), [SNS Management](#SNS%20Management), [jugo-shoten-web](#jugo-shoten-web), [game-tank](#game-tank) |
 | | **Rust** | [myerp/erp-backend-rs](#myerp/erp-backend-rs)（数理最適化・計算集中型バックエンド）, [kako-denpyo](#kako-denpyo)（Axum 0.8 + DuckDB 1.1 単一バイナリ高速検索） |
 | | **Gleam** | [gleam](#gleam)（BEAM/Erlang仮想マシン上で動作する新世代型安全言語の検証） |
-| | **Go** | [QuickNetScan](#QuickNetScan)（Goroutineによる数百スレッド並行LANスキャン、Go WASM UI、単一EXE配布） |
+| | **Go** | [QuickNetScan](#QuickNetScan)（Goroutineによる数百スレッド並行LANスキャン、Go WASM UI、単一EXE配布）, [genka-keisan](#genka-keisan)（2026-12 に見積エンジン・購入実績取込・購入履歴ビューアを Go 化） |
 | | **Java (JDK 25)** | [Spring-boot](#Spring-boot)（Spring Boot 3.5 + Gradle の参照専用REST API） |
 | | **PHP (8.4)** | [production-plan-laravel](#production-plan-laravel)（Laravel 12 + Livewire 3 + PostgreSQL 16、RBAC・監査ログ対応生産計画Web） |
 | | **Kotlin (2.4)** | [kotolin-chat](#kotolin-chat)（Ktor 3 + Compose Multiplatform による会話型業務実行エンジン、更新は承認後のみ実行） |
@@ -55,7 +55,7 @@ timeline
 | | **Vite + React + PWA** | [FieldStyle2026](#FieldStyle2026)（PWA・最短ルートナビ・オフラインキャッシュ）, [jinji-db](#jinji-db) |
 | | **Qt 6 / QML** | [QuickImageView](#QuickImageView), [QuickFolderSize](#QuickFolderSize)（モダンデスクトップGUI、ハードウェアアクセラレーション） |
 | | **WPF / WinForms** | [QuickDock](#QuickDock)（Windowsネイティブ枠なし半透明ドックUI、ドラッグ＆ドロップ） |
-| | **pywebview / WebUI** | [auto-window](#auto-window), [QuickDiskBench](#QuickDiskBench)（HTML/CSS/JSを用いた軽量デスクトップUI） |
+| | **pywebview / WebUI** | [auto-window](#auto-window)（〜2026-11。現在は WebView2 へ移行）, [QuickDiskBench](#QuickDiskBench)（HTML/CSS/JSを用いた軽量デスクトップUI） |
 | | **WebView2 + Go WASM UI** | [QuickNetScan](#QuickNetScan)（Win32 WebView2ホスト上でGo製WASM UIを表示する単一EXE） |
 | | **Streamlit** | [udon-db](#udon-db)（データ探索・管理ダッシュボード） |
 | **バックエンド** | **FastAPI** | [myerp](#myerp), [genka-keisan](#genka-keisan), [ap-drill](#ap-drill), [shadowing-lab](#shadowing-lab), [chumonsho-2seikan](#chumonsho-2seikan), [jinji-db](#jinji-db) |
@@ -73,7 +73,7 @@ timeline
 | | **Claude × Obsidian セカンドブレイン** | [obsidian-claude](#obsidian-claude)（製造業務ヒアリング、SaaS選定基準、ナレッジ体系化） |
 | | **LLM API & Agent** | Gemini API, OpenAI API, Claude API, Ollama, [suuri-chat](#suuri-chat), [shadowing-lab](#shadowing-lab) |
 | | **MCP (Model Context Protocol)** | [fabric](#fabric) (Microsoft Fabric / OneLake Lakehouse連携MCPサーバー), [note](#note) |
-| | **デスクトップ / Web RPA** | [auto-window](#auto-window) (pywinauto + Playwright), [Auto-X](#Auto-X) (170コミットの大規模自動化) |
+| | **デスクトップ / Web RPA** | [auto-window](#auto-window) (pywinauto + Playwright → 2026-12 に C# / FlaUI UIA3 + CDP 直接制御へ移行), [Auto-X](#Auto-X) (170コミットの大規模自動化) |
 | | **Windows Native / 低レイヤ** | Win32 API, NTFS走査, 非マウントドライブ直接アクセス ([QuickDiskRescue](#QuickDiskRescue)), 7-Zip DLL/CLI連携 ([Quick7Zip](#Quick7Zip)) |
 
 ---
@@ -114,7 +114,7 @@ timeline
 - **習得・活用技術**: Playwright, GitHub Actions (CI/CD自動実行), Microsoft Fabric / OneLake Lakehouse, MCP (Model Context Protocol), 大規模業務自動化
 - **主要プロジェクト**:
   - [Auto-X](#Auto-X) (170コミット): 業務プロセスのフルオートメーションを実現する大規模自動化基盤。**初期は GitHub Actions によるクラウド自動実行を採用**し、のちに自宅NASのDocker環境へ自律発展。
-  - [genka-keisan](#genka-keisan): 従来の「Excel＋VBAマクロ」による原価見積業務を、FastAPI + PostgreSQL + Web内製システムへ移行するDX基盤。
+  - [genka-keisan](#genka-keisan): 従来の「Excel＋VBAマクロ」による原価見積業務を、FastAPI + PostgreSQL + Web内製システムへ移行するDX基盤。2026-12 には見積エンジン本体・購入実績取込・購入履歴ビューアを Go（Huma v2 / chi / pgx）へ移植。
   - [fabric](#fabric): Microsoft Fabric / OneLake LakehouseをAIエージェントから操作するためのMCPツール開発。
   - [seikan_2](#seikan_2): 製缶・受発注業務DXシステム。
 
@@ -137,7 +137,7 @@ timeline
   - [agent-loop-demo](#loop/agent-loop-demo): **自律型AIエージェントの自律ループ検証**。テストコードのFAILをAIが自己検知し、コード修正・再テスト合格まで自律実行するRalph Loop基盤を構築。
   - [obsidian-claude](#obsidian-claude): **Claudeと連携したナレッジベース・セカンドブレイン構築**。現場ヒアリング、製造ライン（ステータ部品・溶接工程）、原価見積ロジック、SaaSベンダー選定基準（データ主権・ポータビリティ）を詳細に体系化。
   - [QuickDock](#QuickDock): **C# (.NET 10 / WinForms / WPF)** によるWindows枠なしフローティングドックランチャー。
-  - [auto-window](#auto-window): pywinauto（Win32/UIAアプリ操作）＋ Playwright（Web自動化）＋ pywebview（デスクトップUI）による完全脱商用RPAの内製基盤。
+  - [auto-window](#auto-window): pywinauto（Win32/UIAアプリ操作）＋ Playwright（Web自動化）＋ pywebview（デスクトップUI）による完全脱商用RPAの内製基盤。2026-12 に C# (.NET 10) へ全面移行し、UIA3（FlaUI）/ Chrome DevTools Protocol の自動判別、MCP サーバー、WebView2 画面インスペクタを実装。
   - [shadowing-lab](#shadowing-lab): 英語音声のリンキング・弱形学習Webアプリ（FastAPI + Supabase + LLM）。
   - [ap-drill](#ap-drill): 応用情報技術者（AP）試験対策ドリルシステム。
   - [mont-simu](#mont-simu) (205コミット): モンテカルロシミュレーション / 数理解析GUI。
@@ -175,11 +175,13 @@ timeline
 ---
 
 ### 【2026年12月（現在）】Zig 言語導入 ＆ レガシー Adobe AIR/Flex 基幹モダナイゼーション
-- **習得・活用技術**: Zig 0.17 (Markdown変換コア + C++ Win32 / WebView2), Go 1.27 / Huma v2 (OpenAPI 3.1) / Chi, React 19 / Tailwind CSS v4 / TanStack (Table・Virtual・Query) / Zustand / ECharts 6, SQL Server (`go-mssqldb` / 4層読取専用防御), SWF仕様自動抽出 (108画面), Rust (Axum 0.8 / Tokio / calamine / Rayon), DuckDB 1.1 (組込列指向DB・無停止世代切替), PowerShell夜間自動取込
+- **習得・活用技術**: Zig 0.17 (Markdown変換コア + C++ Win32 / WebView2), Go 1.27 / Huma v2 (OpenAPI 3.1) / Chi, React 19 / Tailwind CSS v4 / TanStack (Table・Virtual・Query) / Zustand / ECharts 6, SQL Server (`go-mssqldb` / 4層読取専用防御), SWF仕様自動抽出 (108画面), Rust (Axum 0.8 / Tokio / calamine / Rayon), DuckDB 1.1 (組込列指向DB・無停止世代切替), PowerShell夜間自動取込, C# (.NET 10) / FlaUI (UIA3) / Chrome DevTools Protocol 直接制御 / 自作 MCP サーバー, Go 単一バイナリ化 (原価見積エンジン・購入実績取込・pg_trgm 索引)
 - **主要プロジェクト**:
   - `QuickM2H` (Zig 0.17 変換コア + C++ Win32 / WebView2 による高速 Markdown→HTML エディタ)
   - `shisaku-clone` (Adobe AIR/Flex 基幹システムの Go 1.27 + React 19 モダナイゼーション、4層読取専用防御・108画面仕様自動抽出・6,000万行超高速照会)
   - `kako-denpyo` (Rust [Axum 0.8 / calamine / Rayon] ＋ DuckDB 1.1 単一バイナリによる月次Excel並列取込・無停止切替・高速検索システム)
+  - `auto-window` (Python 版から C# (.NET 10) へ全面移行。UIA3 / CDP 自動判別・MCP サーバー・WebView2 GUI)
+  - `genka-keisan` (見積エンジン・購入実績取込・購入履歴ビューアを Go へ移植、pg_trgm 索引で高速検索)
   - `Auto-X` (190コミット到達、NAS自動監視・巡回の継続的機能強化)
 ## 4. 総評・スキルの強み
 

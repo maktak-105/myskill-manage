@@ -1,7 +1,7 @@
 # 🚀 半年間のスキル習得＆「できるようになったこと」ケイパビリティマップ
 
 > **対象期間**: 2026年3月〜12月（本格開始の5月以降を中心とする約9ヶ月間）  
-> **開発規模**: 全62プロジェクト / 総コミット数 1,700+ / 15言語 / 自宅NAS・インフラ〜低レイヤ〜クラウド公開まで全方位網羅
+> **開発規模**: 全62プロジェクト / 総コミット数 1,750+ / 15言語 / 自宅NAS・インフラ〜低レイヤ〜クラウド公開まで全方位網羅
 
 ---
 
@@ -60,7 +60,7 @@ mindmap
 
 | できるようになったこと（能力・解決課題） | 活用・習得したスキル | 代表プロジェクト |
 | :--- | :--- | :--- |
-| **Excel/VBA見積業務の脱却とWeb化**<br>膨大なマクロに依存した原価見積を、ブラウザ上で誰でも入力・承認できるデータベース連動システムへ移行 | Python, FastAPI, PostgreSQL, HTML5/CSS, SQLチューニング | [genka-keisan](#genka-keisan) |
+| **Excel/VBA見積業務の脱却とWeb化**<br>膨大なマクロに依存した原価見積を、ブラウザ上で誰でも入力・承認できるデータベース連動システムへ移行 | Python, FastAPI, Go (Huma v2 / chi / pgx), PostgreSQL, HTML5/CSS, SQLチューニング | [genka-keisan](#genka-keisan) |
 | **得意先ユニーク調達EDI固定長電文の自動解析**<br>Shift_JIS固定長テキスト電文を自動パースし、リレーショナルDBへ正規化格納するミッションクリティカル処理（100+コミット） | Python (バイナリ/文字コード処理), PostgreSQL, 正規表現, トランザクション管理 | [chumonsho-2seikan](#chumonsho-2seikan) |
 | **購入部品原価実績DBの安全参照REST API構築**<br>基幹サーバー上の機密実績データを、最小権限・接続数制御・ローカル限定で安全にAPI提供（Fastify/TypeScript） | Node.js, Fastify, TypeScript, PostgreSQL, REST API設計 | [buhin-jisseki](#buhin-jisseki) |
 | **Active Directory（AD）連携による人事マスタ自動同期**<br>組織・社員・役職データをADから自動取得し、常に最新の権限・人事DBを社内に提供 | Python (LDAP/AD連携), PostgreSQL, React, Vite, FastAPI | [jinji-db](#jinji-db) |
@@ -133,9 +133,10 @@ mindmap
 
 | できるようになったこと（能力・解決課題） | 活用・習得したスキル | 代表プロジェクト |
 | :--- | :--- | :--- |
-| **Windowsデスクトップアプリの完全無人自動化**<br>市販RPA不要で、社内レガシーシステムやWindows画面のボタン押し・値入力をプログラム制御 | Python, pywinauto, Windows UI Automation (UIA), ウィンドウハンドル制御 | [auto-window](#auto-window), [shinsa-2026](#shinsa-2026) |
+| **Windowsデスクトップアプリの完全無人自動化**<br>市販RPA不要で、社内レガシーシステムやWindows画面のボタン押し・値入力をプログラム制御 | Python, pywinauto, Windows UI Automation (UIA), ウィンドウハンドル制御（2026-12 に C# (.NET 10) / FlaUI (UIA3) へ全面移行） | [auto-window](#auto-window), [shinsa-2026](#shinsa-2026) |
 | **ヘッドレス・高速ブラウザ自動化**<br>Web画面のデータ自動収集・自動登録をPlaywrightでミリ秒単位で高速実行 | Playwright, Python, Webスクレイピング, ログイン自動化 | [auto-window](#auto-window), [Auto-X](#Auto-X) |
 | **軽量・ポータブルなデスクトップGUIアプリ化**<br>HTML/JSで組んだ画面をpywebviewでラップし、誰でも直感的に使える単体アプリとして現場配布 | pywebview, HTML/JS/CSS, ポータブルアプリパッケージング | [auto-window](#auto-window) |
+| **AIエージェントから任意のWindows画面を操作できるMCP化**<br>UI Automation 3とChrome DevTools Protocolを対象アプリに応じて自動判別し、自作MCPサーバー経由でAIエージェントに画面の調査・操作を開放 | C# (.NET 10), FlaUI (UIA3), Chrome DevTools Protocol, MCP (stdio JSON-RPC 2.0), WebView2, xUnit | [auto-window](#auto-window) |
 | **170コミットの大規模自動化システムの安定運用**<br>長時間のバッチ処理でも落ちない例外処理・リトライ・ログ記録・NAS同期を備えた本格的自動化基盤 | Python, 例外ハンドリング設計, バッチ監視, Gitバージョン管理 | [Auto-X](#Auto-X) |
 
 ---

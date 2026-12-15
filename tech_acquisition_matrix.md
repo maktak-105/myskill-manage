@@ -19,7 +19,7 @@
 | **2026.09**<br>（先端自律AI・C#） | **C#** (.NET 10)<br>**PowerShell**<br>**Gleam** (BEAM言語)<br>Markdown | — | **WPF** (XAML)<br>**Windows Forms** (WinForms)<br>**pywebview** (HTML5デスクトップ) | **pywinauto** (Windows UI Automation)<br>**Jest** (TDDテストランナー) | ローカルVault<br>(Obsidian Markdown DB) | **.NET 10 Runtime**<br>BEAM (Erlang 仮想マシン) | **自律型AIループ** (Ralph Loop / TDD自己修復)<br>**Claude API** (セカンドブレイン連動)<br>**Ollama** (ローカルLLMハック) |
 | **2026.10**<br>（自宅NAS自前クラウド・基幹DX深化） | — | **Fastify**<br>(TypeScript高速REST API) | — | **node-postgres** (pg)<br>LDAP / AD連携ライブラリ<br>Power Apps Code Apps SDK | **社内オンプレPostgreSQL**<br>(部内専用サーバー)<br>**Active Directory**<br>(組織・人事マスタディレクトリ) | **QNAP NAS** (Container Station)<br>**Docker / Docker Compose**<br>**Cloudflare Tunnel** (Named Tunnel)<br>**Cloudflare Access** (Zero Trust認証)<br>pg_dump 14世代ローテーション自動バックアップ | **STAR法 評価プロンプト設計**<br>昇格模擬面接AIエンジン |
 | **2026.11**<br>（Go/Java/PHP/Kotlin言語拡張・エッジ展開） | **Go**<br>(Goroutine並行処理)<br>**Java**<br>(JDK 25)<br>**PHP**<br>(8.4)<br>**Kotlin**<br>(2.4 / JVM) | **Spring Boot 3.5**<br>(Java 25 / Gradle)<br>**Laravel 12**<br>(Livewire 3 / Volt)<br>**Ktor 3**<br>(Kotlin Server) | **WebView2**<br>(+ Go WASM UI)<br>**Compose Multiplatform**<br>(Desktop) | **Gradle** (Kotlin DSL)<br>**pgx/v5** (Go PG)<br>**Pest 3** (PHP Test) | **Cloudflare D1** (エッジSQL)<br>Cloudflare R2 (ストレージ) | **Cloudflare Workers** (エッジ本番運用) | **会話型業務実行エンジン**<br>(Tool Calling + 承認後実行) |
-| **2026.12**<br>（Zig導入・Flex基幹刷新） | **Zig**<br>(0.17 コア実装) | **Huma v2**<br>(Go OpenAPI 3.1)<br>**Chi** / **Axum 0.8** (Rust)<br>**Tailwind v4** | **Zig + WebView2**<br>(C++ Win32ホスト) | **TanStack** (Table / Virtual / Query)<br>**Zustand** / **ECharts 6**<br>**go-mssqldb**<br>**calamine / Rayon** (Rust) | **SQL Server**<br>(4層読取専用防御)<br>**DuckDB 1.1**<br>(組込列指向OLAP) | SWF仕様自動抽出<br>夜間自動取込タスク | — |
+| **2026.12**<br>（Zig導入・Flex基幹刷新） | **Zig**<br>(0.17 コア実装) | **Huma v2**<br>(Go OpenAPI 3.1)<br>**Chi** / **Axum 0.8** (Rust)<br>**Tailwind v4** | **Zig + WebView2**<br>(C++ Win32ホスト) | **TanStack** (Table / Virtual / Query)<br>**Zustand** / **ECharts 6**<br>**go-mssqldb**<br>**calamine / Rayon** (Rust)<br>**FlaUI** (UIA3 / C#)<br>**CDP** 直接制御 (ClientWebSocket) | **SQL Server**<br>(4層読取専用防御)<br>**DuckDB 1.1**<br>(組込列指向OLAP) | SWF仕様自動抽出<br>夜間自動取込タスク | **自作MCPサーバー**<br>(C# / stdio JSON-RPC 2.0) |
 
 ---
 
@@ -108,6 +108,7 @@ timeline
     2026-07 : Microsoft Fabric Lakehouse × MCP
     2026-09 : 自律AIループ (Ralph Loop) : Claude API セカンドブレイン : Ollama ローカルLLM
     2026-10 : STAR法評価プロンプトエンジニアリング : 昇格面接AI
+    2026-12 : 自作MCPサーバー (C# .NET 10 / UIA3・CDP 画面操作)
 ```
 - **API連携**: OpenAI API, Gemini API（ストリーミング対話）, Claude API
 - **プロトコル・先端ハック**: MCP（Model Context Protocol 自作連携ツール）, Ollama（ローカルLLM/プロンプトハック）

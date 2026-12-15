@@ -97,8 +97,8 @@
     "name": "FieldStyle2026",
     "start_month": "2026-05",
     "start_date": "2026-05-02",
-    "latest_date": "2026-11-11",
-    "commit_count": 71,
+    "latest_date": "2026-12-15",
+    "commit_count": 72,
     "languages": [
       "Python",
       "TypeScript"
@@ -327,7 +327,7 @@
     "name": "AI_mensetsu",
     "start_month": "2026-06",
     "start_date": "2026-06-17",
-    "latest_date": "2026-06-22",
+    "latest_date": "2026-12-14",
     "commit_count": 0,
     "languages": [],
     "frontend": [],
@@ -385,9 +385,10 @@
     "name": "genka-keisan",
     "start_month": "2023-10",
     "start_date": "2023-10-20",
-    "latest_date": "2026-12-09",
-    "commit_count": 58,
+    "latest_date": "2026-12-15",
+    "commit_count": 61,
     "languages": [
+      "Go",
       "JavaScript",
       "Python",
       "SQL"
@@ -396,18 +397,21 @@
       "HTML5/CSS3/Vanilla JS"
     ],
     "backend": [
-      "FastAPI"
+      "FastAPI",
+      "Go 1.27",
+      "Huma v2 (OpenAPI 3.1)"
     ],
     "database": [
-      "PostgreSQL"
+      "PostgreSQL",
+      "SQL Server (go-mssqldb / 参照専用)"
     ],
     "tools_infra": [
       "Excel/VBA連携"
     ],
-    "desc": "試作原価計算・見積シミュレーションエンジン（FastAPI + PostgreSQL + React）",
+    "desc": "試作原価計算・見積シミュレーションエンジン。Excel＋VBAの算出ロジックを Go（Huma v2 / chi / pgx）＋ PostgreSQL へ移植し、採用単価の出典と計算根拠を追跡可能に。購入実績Excelの自動取込と購入履歴ビューアも Go 単一バイナリ化（pg_trgm 索引で高速検索）。",
     "display_month": "2026-07",
-    "desc_ja": "試作原価計算・見積シミュレーションエンジン（FastAPI + PostgreSQL + React）",
-    "desc_en": "Cost Calculation & Prototype Quotation Engine (FastAPI + PostgreSQL + React)"
+    "desc_ja": "試作原価計算・見積シミュレーションエンジン。Excel＋VBAの算出ロジックを Go（Huma v2 / chi / pgx）＋ PostgreSQL へ移植し、採用単価の出典と計算根拠を追跡可能に。購入実績Excelの自動取込と購入履歴ビューアも Go 単一バイナリ化（pg_trgm 索引で高速検索）。",
+    "desc_en": "Prototype cost estimation engine porting Excel/VBA logic to Go (Huma v2 / chi / pgx) + PostgreSQL with traceable price sources and calculation basis; the purchase-history Excel importer and viewer are rebuilt as Go single binaries (pg_trgm-indexed search)."
   },
   {
     "name": "fabric",
@@ -536,8 +540,8 @@
     "name": "QuickImageView",
     "start_month": "2014-03",
     "start_date": "2014-03-11",
-    "latest_date": "2026-09-23",
-    "commit_count": 55,
+    "latest_date": "2026-12-14",
+    "commit_count": 58,
     "languages": [
       "C++",
       "Python",
@@ -694,27 +698,28 @@
     "name": "auto-window",
     "start_month": "2026-09",
     "start_date": "2026-09-04",
-    "latest_date": "2026-11-27",
-    "commit_count": 29,
+    "latest_date": "2026-12-14",
+    "commit_count": 30,
     "languages": [
-      "JavaScript",
-      "Python"
+      "C#",
+      "JavaScript"
     ],
     "frontend": [
-      "pywebview (Desktop GUI)"
+      "WebView2 (Desktop GUI)"
     ],
     "backend": [],
     "database": [],
     "tools_infra": [
-      "LLM API (OpenAI/Claude/Gemini/Ollama)",
-      "Playwright (Web RPA)",
+      "Chrome DevTools Protocol (CDP)",
+      "MCP (Model Context Protocol)",
+      "UI Automation 3 (FlaUI)",
       "Win32 API / Windows Native",
-      "pywinauto (Windows RPA)"
+      "xUnit"
     ],
-    "desc": "商用RPA不要。pywinauto（デスクトップUIA）× Playwright（Web）のハイブリッド自動化基盤。",
+    "desc": "商用RPA不要のWindows UI自動化ツール。Python（pywinauto × Playwright）版から C# (.NET 10) へ全面移行し、UI Automation 3（FlaUI）と Chrome DevTools Protocol を対象アプリに応じて自動判別して操作。AIエージェント向け MCP サーバーと WebView2 画面インスペクタを内蔵。",
     "display_month": "2026-09",
-    "desc_ja": "商用RPA不要。pywinauto（デスクトップUIA）× Playwright（Web）のハイブリッド自動化基盤。",
-    "desc_en": "Hybrid automation platform combining pywinauto (Windows UIA) & Playwright (Web)."
+    "desc_ja": "商用RPA不要のWindows UI自動化ツール。Python（pywinauto × Playwright）版から C# (.NET 10) へ全面移行し、UI Automation 3（FlaUI）と Chrome DevTools Protocol を対象アプリに応じて自動判別して操作。AIエージェント向け MCP サーバーと WebView2 画面インスペクタを内蔵。",
+    "desc_en": "License-free Windows UI automation tool, fully migrated from Python (pywinauto × Playwright) to C# (.NET 10). Auto-selects UI Automation 3 (FlaUI) or direct Chrome DevTools Protocol per target app, with a built-in MCP server for AI agents and a WebView2 screen inspector."
   },
   {
     "name": "agent-loop-demo",
@@ -826,7 +831,7 @@
     "start_month": "2026-09",
     "start_date": "2026-09-23",
     "latest_date": "2026-09-23",
-    "commit_count": 8,
+    "commit_count": 16,
     "languages": [
       "Markdown",
       "Python"
@@ -1007,8 +1012,8 @@
     "name": "buhin-jisseki",
     "start_month": "2026-10",
     "start_date": "2026-10-28",
-    "latest_date": "2026-11-17",
-    "commit_count": 7,
+    "latest_date": "2026-12-15",
+    "commit_count": 9,
     "languages": [
       "TypeScript"
     ],
@@ -1055,8 +1060,8 @@
     "name": "jinji-db",
     "start_month": "2026-10",
     "start_date": "2026-10-07",
-    "latest_date": "2026-11-18",
-    "commit_count": 7,
+    "latest_date": "2026-12-15",
+    "commit_count": 8,
     "languages": [
       "Python",
       "SQL",
@@ -1112,8 +1117,8 @@
     "name": "game-tank",
     "start_month": "2026-10",
     "start_date": "2026-10-22",
-    "latest_date": "2026-10-22",
-    "commit_count": 1,
+    "latest_date": "2026-12-15",
+    "commit_count": 2,
     "languages": [
       "JavaScript"
     ],
@@ -1148,7 +1153,7 @@
     "name": "PowerApps_CodeApp",
     "start_month": "2026-10",
     "start_date": "2026-10-20",
-    "latest_date": "2026-11-18",
+    "latest_date": "2026-12-15",
     "commit_count": 0,
     "languages": [
       "TypeScript"
@@ -1351,8 +1356,8 @@
     "name": "dramlog-bar",
     "start_month": "2026-11",
     "start_date": "2026-11-08",
-    "latest_date": "2026-12-09",
-    "commit_count": 28,
+    "latest_date": "2026-12-15",
+    "commit_count": 34,
     "languages": [
       "TypeScript",
       "JavaScript"
@@ -1377,8 +1382,8 @@
     "name": "production-plan-laravel",
     "start_month": "2026-11",
     "start_date": "2026-11-20",
-    "latest_date": "2026-11-20",
-    "commit_count": 2,
+    "latest_date": "2026-12-15",
+    "commit_count": 3,
     "languages": [
       "PHP",
       "JavaScript"
@@ -1408,7 +1413,7 @@
     "name": "production-plan-go",
     "start_month": "2026-11",
     "start_date": "2026-11-20",
-    "latest_date": "2026-12-09",
+    "latest_date": "2026-12-14",
     "commit_count": 6,
     "languages": [
       "Go",
@@ -1438,8 +1443,8 @@
     "name": "kotolin-chat",
     "start_month": "2026-11",
     "start_date": "2026-11-30",
-    "latest_date": "2026-11-30",
-    "commit_count": 2,
+    "latest_date": "2026-12-10",
+    "commit_count": 3,
     "languages": [
       "Kotlin"
     ],
@@ -1457,10 +1462,10 @@
       "LLM API (OpenAI/Claude/Gemini/Ollama)",
       "Tool Calling / Human-in-the-loop Confirmation"
     ],
-    "desc": "会話で業務システムを操作する汎用会話エンジン（Kotlin）。照会は即時実行、更新は確認カードで承認後のみ業務システム側で実行。Ktor + SQLite の在庫・発注サンプルと Compose Multiplatform デスクトップアプリ付き。",
+    "desc": "会話で業務システムを操作する汎用会話エンジン（Kotlin）。照会は即時実行、更新は確認カードで承認後のみ業務システム側で実行。Ktor + SQLite の在庫・発注サンプルと Compose Multiplatform デスクトップアプリ付き。Web検索ツール（web_search）を追加し、汎用AIアシスタントとしても利用可能。",
     "display_month": "2026-11",
-    "desc_ja": "会話で業務システムを操作する汎用会話エンジン（Kotlin）。照会は即時実行、更新は確認カードで承認後のみ業務システム側で実行。Ktor + SQLite の在庫・発注サンプルと Compose Multiplatform デスクトップアプリ付き。",
-    "desc_en": "General-purpose conversational engine (Kotlin) for operating business systems by chat: reads run immediately, writes run on the business system only after user approval via a confirmation card. Includes a Ktor + SQLite inventory/order sample and a Compose Multiplatform desktop app."
+    "desc_ja": "会話で業務システムを操作する汎用会話エンジン（Kotlin）。照会は即時実行、更新は確認カードで承認後のみ業務システム側で実行。Ktor + SQLite の在庫・発注サンプルと Compose Multiplatform デスクトップアプリ付き。Web検索ツール（web_search）を追加し、汎用AIアシスタントとしても利用可能。",
+    "desc_en": "General-purpose conversational engine (Kotlin) for operating business systems by chat: reads run immediately, writes run on the business system only after user approval via a confirmation card. Includes a Ktor + SQLite inventory/order sample and a Compose Multiplatform desktop app. Also usable as a general AI assistant with a web_search tool."
   },
   {
     "name": "QuickM2H",
@@ -1494,8 +1499,8 @@
     "name": "shisaku-clone",
     "start_month": "2026-12",
     "start_date": "2026-12-08",
-    "latest_date": "2026-12-09",
-    "commit_count": 10,
+    "latest_date": "2026-12-14",
+    "commit_count": 12,
     "languages": [
       "Go",
       "TypeScript",
@@ -1531,8 +1536,8 @@
     "name": "kako-denpyo",
     "start_month": "2026-12",
     "start_date": "2026-12-08",
-    "latest_date": "2026-12-10",
-    "commit_count": 4,
+    "latest_date": "2026-12-14",
+    "commit_count": 12,
     "languages": [
       "Rust",
       "PowerShell",
