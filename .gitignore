@@ -1,2 +1,3 @@
 tools/scan_roots.local.txt
 __pycache__/
+security/*.local.md
