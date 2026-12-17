@@ -38,6 +38,15 @@ python rescan_git.py --apply
 
 ## 更新履歴
 
+- **2026-12-17**: Bun 移行の反映と再スキャン。64プロジェクト / 1,789コミット / 15言語。
+  - 依頼: Bun を使って2件ほどプロジェクトを改修したので最新情報に更新する（記録してから着手）。
+  - Bun 利用の確認結果: 走査ルート全体の `bun.lock` / `bunfig.toml`・Bun コマンド記述・Git ログ・各AIのセッション履歴を確認したが、Bun 化されていたのは **myerp（erp-frontend）1件のみ**。2件目は特定できず。
+  - myerp: Next.js フロントエンドを Bun 1.4.5 へ完全移行（パッケージ管理・`bun --bun` ランタイム・Jest→`bun test`）。説明文・`frontend`（Next.js 追加）・`tools_infra`（Bun 1.4）を更新し、各ドキュメントとダッシュボードに12月の実績（テスト約6.1倍・ビルド約2.6倍・並列SSR約1.55倍）を追記。
+  - コミット数・最終更新日（`rescan_git.py --apply`）: camp, genka-keisan, myDB, myerp, production-plan-laravel, shisaku-clone, SNS Management, suuri-chat（多くは 12/16 の Next.js 16.5.2 セキュリティ更新）。
+  - 新規: `AS400`（Spring Boot 3.5 + jt400 による IBM i 完全参照専用 API ＋ React 19 ポータル。Git 初回コミット 2026-12-16）、`QuickFonts`（Python + fontTools / pyclipper + WebView2 の日本語TTF作成アプリ。Git 無しのため commit_count=0、着手日はフォルダ内最古ファイル日 2026-12-15）。
+  - 対象外: `uipath-tools`（既存RPAワークフローの分析資料のみで開発コードなし）を `rescan_git.py` の `EXCLUDE` に追加。
+  - ダッシュボードの古い表記「All 50 Projects」「portfolio of 50」を 64 に修正。
+
 - **2026-12-15**: `source` 配下のフォルダ構成変更（業務系・個人開発・店舗系のサブフォルダへ分割、一部フォルダ名変更）に伴い全フォルダを再スキャン。62プロジェクト / 1,752コミット / 15言語。
   - 依頼: フォルダ構成を変えたので一通りスキャンして最新化する（記録してから着手）。
   - フォルダ名変更の対応付け: `過去伝票`→kako-denpyo、`試作システム`→shisaku-clone、`konyu-buhin`→Spring-boot、`dramlog-alma`→dramlog-bar、`___appli-template`→quick-app-template。生産計画は1リポジトリ（original / clone / clone2）へ統合されたため、`clone`→production-plan-laravel、`clone2`→production-plan-go としてサブフォルダ単位で集計。

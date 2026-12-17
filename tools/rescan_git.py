@@ -23,7 +23,7 @@ ROOTS_FILE = os.path.join(HERE, 'scan_roots.local.txt')
 DEFAULT_ROOTS = [r'~\source\project']
 
 # 走査対象外（開発プロジェクトではない / 空フォルダ / 共通ルール置き場）
-EXCLUDE = {'.vscode', '_rules', 'rikonico'}
+EXCLUDE = {'.vscode', '_rules', 'rikonico', 'uipath-tools'}
 
 # フォルダ名 → 登録名（フォルダ名変更・リポジトリ名と異なる登録名の対応）
 ALIASES = {

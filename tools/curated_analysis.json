@@ -3,8 +3,8 @@
     "name": "myerp",
     "start_month": "2026-02",
     "start_date": "2026-02-25",
-    "latest_date": "2026-11-17",
-    "commit_count": 37,
+    "latest_date": "2026-12-16",
+    "commit_count": 42,
     "languages": [
       "Python",
       "Rust",
@@ -12,6 +12,7 @@
       "TypeScript"
     ],
     "frontend": [
+      "Next.js",
       "React"
     ],
     "backend": [
@@ -24,20 +25,21 @@
       "Supabase (PostgreSQL BaaS)"
     ],
     "tools_infra": [
+      "Bun 1.4 (Runtime / Package Manager / bun test)",
       "Excel/VBA連携",
       "LLM API (OpenAI/Claude/Gemini/Ollama)"
     ],
-    "desc": "数理最適化（MILP）による設備負荷平準化と生産計画自動立案システム。Rust計算エンジン連携。",
+    "desc": "数理最適化（MILP）による設備負荷平準化と生産計画自動立案システム。Rust計算エンジン連携。2026-12 にフロントエンド（Next.js）を Bun 1.4 へ完全移行（パッケージ管理・ランタイム・bun test）し、テスト約6倍・ビルド約2.6倍・並列SSRスループット約1.55倍に高速化。",
     "display_month": "2026-03",
-    "desc_ja": "数理最適化（MILP）による設備負荷平準化と生産計画自動立案システム。Rust計算エンジン連携。",
-    "desc_en": "Production planning system with mathematical optimization (MILP) & Rust computation engine."
+    "desc_ja": "数理最適化（MILP）による設備負荷平準化と生産計画自動立案システム。Rust計算エンジン連携。2026-12 にフロントエンド（Next.js）を Bun 1.4 へ完全移行（パッケージ管理・ランタイム・bun test）し、テスト約6倍・ビルド約2.6倍・並列SSRスループット約1.55倍に高速化。",
+    "desc_en": "Production planning system with mathematical optimization (MILP) & Rust computation engine. In Dec 2026 the Next.js frontend was fully migrated to Bun 1.4 (package manager, runtime and bun test): ~6x faster tests, ~2.6x faster builds and ~1.55x concurrent SSR throughput."
   },
   {
     "name": "myDB",
     "start_month": "2026-04",
     "start_date": "2026-04-06",
-    "latest_date": "2026-11-25",
-    "commit_count": 32,
+    "latest_date": "2026-12-16",
+    "commit_count": 33,
     "languages": [
       "Python",
       "TypeScript"
@@ -223,8 +225,8 @@
     "name": "suuri-chat",
     "start_month": "2026-06",
     "start_date": "2026-06-09",
-    "latest_date": "2026-11-18",
-    "commit_count": 43,
+    "latest_date": "2026-12-16",
+    "commit_count": 44,
     "languages": [
       "TypeScript"
     ],
@@ -266,8 +268,8 @@
     "name": "SNS Management",
     "start_month": "2026-06",
     "start_date": "2026-06-25",
-    "latest_date": "2026-09-24",
-    "commit_count": 16,
+    "latest_date": "2026-12-16",
+    "commit_count": 17,
     "languages": [
       "Python",
       "SQL",
@@ -386,7 +388,7 @@
     "start_month": "2023-10",
     "start_date": "2023-10-20",
     "latest_date": "2026-12-15",
-    "commit_count": 61,
+    "commit_count": 62,
     "languages": [
       "Go",
       "JavaScript",
@@ -484,8 +486,8 @@
     "name": "camp",
     "start_month": "2026-08",
     "start_date": "2026-08-06",
-    "latest_date": "2026-11-18",
-    "commit_count": 64,
+    "latest_date": "2026-12-16",
+    "commit_count": 82,
     "languages": [
       "Python",
       "SQL",
@@ -1382,8 +1384,8 @@
     "name": "production-plan-laravel",
     "start_month": "2026-11",
     "start_date": "2026-11-20",
-    "latest_date": "2026-12-15",
-    "commit_count": 3,
+    "latest_date": "2026-12-16",
+    "commit_count": 4,
     "languages": [
       "PHP",
       "JavaScript"
@@ -1499,8 +1501,8 @@
     "name": "shisaku-clone",
     "start_month": "2026-12",
     "start_date": "2026-12-08",
-    "latest_date": "2026-12-14",
-    "commit_count": 12,
+    "latest_date": "2026-12-15",
+    "commit_count": 15,
     "languages": [
       "Go",
       "TypeScript",
@@ -1563,5 +1565,62 @@
     "display_month": "2026-12",
     "desc_ja": "月次Excel伝票（.xls/.xlsx）を Rust (Axum 0.8 / calamine / Rayon) ＋ DuckDB 1.1 単一バイナリで並列取込・高速検索する過去伝票検索システム（旧Python/PG版から刷新、世代ファイル＋無停止リロード対応）。",
     "desc_en": "High-speed historical voucher search & importer rebuilt as a single-binary Rust (Axum 0.8 / calamine / Rayon) + DuckDB 1.1 app with parallel Excel ingestion and zero-downtime generation reload."
+  },
+  {
+    "name": "QuickFonts",
+    "start_month": "2026-12",
+    "start_date": "2026-12-15",
+    "latest_date": "2026-12-16",
+    "commit_count": 0,
+    "languages": [
+      "Python",
+      "JavaScript"
+    ],
+    "frontend": [
+      "WebView2 (Desktop GUI)",
+      "HTML5/CSS3/Vanilla JS"
+    ],
+    "backend": [
+      "Python"
+    ],
+    "database": [],
+    "tools_infra": [
+      "fontTools / pyclipper (TTF生成)",
+      "PyInstaller (EXE配布)"
+    ],
+    "desc": "ベース書体5種から等幅／プロポーショナルの日本語TrueTypeフォントを生成するWindowsアプリ。JIS第3水準を含む全8,302文字の出力と、筆ペン調の止め・はね・払いの描き分けに対応。",
+    "display_month": "2026-12",
+    "desc_ja": "ベース書体5種から等幅／プロポーショナルの日本語TrueTypeフォントを生成するWindowsアプリ。JIS第3水準を含む全8,302文字の出力と、筆ペン調の止め・はね・払いの描き分けに対応。",
+    "desc_en": "Windows app that generates Japanese TrueType fonts (monospaced or proportional) from five bundled base typefaces, covering all 8,302 characters including JIS Level 3 kanji, with a brush-pen style that renders stroke endings."
+  },
+  {
+    "name": "AS400",
+    "start_month": "2026-12",
+    "start_date": "2026-12-16",
+    "latest_date": "2026-12-17",
+    "commit_count": 6,
+    "languages": [
+      "Java",
+      "TypeScript"
+    ],
+    "frontend": [
+      "React 19",
+      "Vite 6",
+      "Tailwind CSS v4"
+    ],
+    "backend": [
+      "Spring Boot"
+    ],
+    "database": [
+      "IBM i Db2 (jt400 JDBC / 参照専用)"
+    ],
+    "tools_infra": [
+      "Maven",
+      "OpenAPI / Swagger UI"
+    ],
+    "desc": "IBM i (AS/400) 基幹DBへ jt400 (JDBC) で完全参照専用に接続する Spring Boot 3.5 REST API と、React + TypeScript のDB探索・トレーサビリティ検索ポータル。メニュー／CL／RPG・データフロー・常駐バッチの仕様を文書化。",
+    "display_month": "2026-12",
+    "desc_ja": "IBM i (AS/400) 基幹DBへ jt400 (JDBC) で完全参照専用に接続する Spring Boot 3.5 REST API と、React + TypeScript のDB探索・トレーサビリティ検索ポータル。メニュー／CL／RPG・データフロー・常駐バッチの仕様を文書化。",
+    "desc_en": "Strictly read-only Spring Boot 3.5 REST API connecting to an IBM i (AS/400) core database via jt400 (JDBC), with a React + TypeScript portal for DB exploration and traceability search, plus documented menu/CL/RPG, data-flow and batch-job specifications."
   }
 ]
