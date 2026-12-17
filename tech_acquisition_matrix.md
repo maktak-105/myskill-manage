@@ -19,7 +19,7 @@
 | **2026.09**<br>（先端自律AI・C#） | **C#** (.NET 10)<br>**PowerShell**<br>**Gleam** (BEAM言語)<br>Markdown | — | **WPF** (XAML)<br>**Windows Forms** (WinForms)<br>**pywebview** (HTML5デスクトップ) | **pywinauto** (Windows UI Automation)<br>**Jest** (TDDテストランナー) | ローカルVault<br>(Obsidian Markdown DB) | **.NET 10 Runtime**<br>BEAM (Erlang 仮想マシン) | **自律型AIループ** (Ralph Loop / TDD自己修復)<br>**Claude API** (セカンドブレイン連動)<br>**Ollama** (ローカルLLMハック) |
 | **2026.10**<br>（自宅NAS自前クラウド・基幹DX深化） | — | **Fastify**<br>(TypeScript高速REST API) | — | **node-postgres** (pg)<br>LDAP / AD連携ライブラリ<br>Power Apps Code Apps SDK | **社内オンプレPostgreSQL**<br>(部内専用サーバー)<br>**Active Directory**<br>(組織・人事マスタディレクトリ) | **QNAP NAS** (Container Station)<br>**Docker / Docker Compose**<br>**Cloudflare Tunnel** (Named Tunnel)<br>**Cloudflare Access** (Zero Trust認証)<br>pg_dump 14世代ローテーション自動バックアップ | **STAR法 評価プロンプト設計**<br>昇格模擬面接AIエンジン |
 | **2026.11**<br>（Go/Java/PHP/Kotlin言語拡張・エッジ展開） | **Go**<br>(Goroutine並行処理)<br>**Java**<br>(JDK 25)<br>**PHP**<br>(8.4)<br>**Kotlin**<br>(2.4 / JVM) | **Spring Boot 3.5**<br>(Java 25 / Gradle)<br>**Laravel 12**<br>(Livewire 3 / Volt)<br>**Ktor 3**<br>(Kotlin Server) | **WebView2**<br>(+ Go WASM UI)<br>**Compose Multiplatform**<br>(Desktop) | **Gradle** (Kotlin DSL)<br>**pgx/v5** (Go PG)<br>**Pest 3** (PHP Test) | **Cloudflare D1** (エッジSQL)<br>Cloudflare R2 (ストレージ) | **Cloudflare Workers** (エッジ本番運用) | **会話型業務実行エンジン**<br>(Tool Calling + 承認後実行) |
-| **2026.12**<br>（Zig導入・Flex基幹刷新） | **Zig**<br>(0.17 コア実装) | **Huma v2**<br>(Go OpenAPI 3.1)<br>**Chi** / **Axum 0.8** (Rust)<br>**Tailwind v4** | **Zig + WebView2**<br>(C++ Win32ホスト) | **TanStack** (Table / Virtual / Query)<br>**Zustand** / **ECharts 6**<br>**go-mssqldb**<br>**calamine / Rayon** (Rust)<br>**FlaUI** (UIA3 / C#)<br>**CDP** 直接制御 (ClientWebSocket)<br>**jt400** (IBM i JDBC)<br>**fontTools / pyclipper** (TTF生成) | **SQL Server**<br>(4層読取専用防御)<br>**DuckDB 1.1**<br>(組込列指向OLAP)<br>**IBM i Db2**<br>(AS/400 完全参照専用) | SWF仕様自動抽出<br>夜間自動取込タスク<br>**Bun 1.4**<br>(JSランタイム / bun test) | **自作MCPサーバー**<br>(C# / stdio JSON-RPC 2.0) |
+| **2026.12**<br>（Zig導入・Flex基幹刷新） | **Zig**<br>(0.17 コア実装) | **Huma v2**<br>(Go OpenAPI 3.1)<br>**Chi** / **Axum 0.8** (Rust)<br>**Tailwind v4** | **Zig + WebView2**<br>(C++ Win32ホスト) | **TanStack** (Table / Virtual / Query)<br>**Zustand** / **ECharts 6**<br>**go-mssqldb**<br>**calamine / Rayon** (Rust)<br>**FlaUI** (UIA3 / C#)<br>**CDP** 直接制御 (ClientWebSocket)<br>**jt400** (IBM i JDBC)<br>**fontTools / pyclipper** (TTF生成)<br>**Bun 1.4**<br>(JSランタイム / パッケージ管理 / bun test) | **SQL Server**<br>(4層読取専用防御)<br>**DuckDB 1.1**<br>(組込列指向OLAP)<br>**IBM i Db2**<br>(AS/400 完全参照専用) | SWF仕様自動抽出<br>夜間自動取込タスク | **自作MCPサーバー**<br>(C# / stdio JSON-RPC 2.0) |
 
 ---
 
@@ -60,10 +60,11 @@ timeline
     2026-09 : WPF (C# XAML) : WinForms : pywebview
     2026-10 : Fastify (Node.js / TS)
     2026-11 : Spring Boot 3.5 (Java 25) : Laravel 12 (Livewire 3) : Ktor 3 (Kotlin) : Compose Multiplatform
-    2026-12 : Huma v2 (Go OpenAPI 3.1) : Chi : Axum 0.8 (Rust) : Tailwind CSS v4
+    2026-12 : Huma v2 (Go OpenAPI 3.1) : Chi : Axum 0.8 (Rust) : Tailwind CSS v4 : Bun 1.4 (JSランタイム / ツールチェーン)
 ```
 - **Web/API**: FastAPI（型安全Python API）、Next.js（App Router SSR/SSG）、Fastify（高速Node/TS）、Express、Streamlit、Vite、Spring Boot（Java 25）、Laravel 12（PHP 8.4）、Ktor 3（Kotlin）
 - **デスクトップGUI**: Qt 6 / QML（GPUアクセラレーション）、WPF / WinForms（.NET 10ネイティブ）、pywebview（Web技術流用デスクトップ）、WebView2 + Go WASM UI（単一EXE）、Compose Multiplatform（Kotlin デスクトップ）
+- **JSランタイム / ツールチェーン**: Bun 1.4（Node.js 互換ランタイム＋パッケージ管理＋テストランナー。myerp の Next.js フロントエンドで npm + Node.js + Jest から移行し、テスト約6.1倍・ビルド約2.6倍・依存インストール約21倍）
 
 ---
 
@@ -93,12 +94,10 @@ timeline
     2026-08 : Cloudflare Workers / Pages / Wrangler
     2026-09 : .NET 10 ランタイム : Erlang BEAM
     2026-10 : QNAP NAS (Container Station) : Docker Compose : Cloudflare Tunnel : Cloudflare Access (Zero Trust) : 14世代バックアップ
-    2026-12 : Bun 1.4 (Next.js ランタイム / パッケージ管理 / bun test)
 ```
 - **自前クラウド（自宅NAS）**: QNAP NAS上で Docker Compose を駆使し、PostgreSQL 16、Next.js standalone、常駐バッチを24時間運用。
 - **ゼロトラスト公開**: ポート開放不要の Cloudflare Named Tunnel ＋ メールワンタイムPIN認証の Cloudflare Access。
 - **パブリッククラウド・エッジ**: Vercel（PWA本番運用）、Cloudflare Workers / Pages（エッジ配信）、GitHub Actions（CI/CD自動化）。
-- **JSランタイム刷新**: Bun 1.4 で Next.js フロントエンドのパッケージ管理・ランタイム・テストを一本化（myerp。テスト約6.1倍・ビルド約2.6倍・依存インストール約21倍）。
 
 ---
 

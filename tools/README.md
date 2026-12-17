@@ -46,6 +46,7 @@ python rescan_git.py --apply
   - 新規: `AS400`（Spring Boot 3.5 + jt400 による IBM i 完全参照専用 API ＋ React 19 ポータル。Git 初回コミット 2026-12-16）、`QuickFonts`（Python + fontTools / pyclipper + WebView2 の日本語TTF作成アプリ。Git 無しのため commit_count=0、着手日はフォルダ内最古ファイル日 2026-12-15）。
   - 対象外: `uipath-tools`（既存RPAワークフローの分析資料のみで開発コードなし）を `rescan_git.py` の `EXCLUDE` に追加。
   - ダッシュボードの古い表記「All 50 Projects」「portfolio of 50」を 64 に修正。
+  - 指摘対応: Bun を「インフラ & クラウド」に分類していた誤りを修正。Bun は JS ランタイム＋ツールチェーン（パッケージ管理・テストランナー）なので、Gradle 等と同じ「ライブラリ & ツールキット」列、フレームワーク／ランタイムのタイムライン、技術ノートの「バックエンド・API・中間ツール」（Jest の隣）、スタック履歴の「フロントエンド」群（Next.js の直後）へ移動。`curated_analysis.json` の `tools_infra` は「ツール・インフラ」共通欄（Gradle / Pest と同じ扱い）のため維持。
 
 - **2026-12-15**: `source` 配下のフォルダ構成変更（業務系・個人開発・店舗系のサブフォルダへ分割、一部フォルダ名変更）に伴い全フォルダを再スキャン。62プロジェクト / 1,752コミット / 15言語。
   - 依頼: フォルダ構成を変えたので一通りスキャンして最新化する（記録してから着手）。

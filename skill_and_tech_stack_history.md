@@ -38,7 +38,6 @@ timeline
 | | **Vercel デプロイ・公開** | [FieldStyle2026](#FieldStyle2026)（展示会ナビPWA本番公開）, [udon-db](#udon-db)（香川うどんツアーDB本番公開） |
 | | **Cloudflare Workers / Pages** | [jugo-shoten-web](#jugo-shoten-web)（WranglerによるエッジサーバーレスWeb配信）, [line-harness](#line-harness)（Workers + D1 + R2 上のLINE公式アカウント基盤の運用ドキュメント） |
 | | **GitHub Actions** | [Auto-X](#Auto-X)（最初期のCI/CDクラウド自動化実行から自宅NAS自前インフラへの進化） |
-| | **Bun 1.4（JS ランタイム / パッケージ管理 / テスト）** | [myerp](#myerp)（2026-12 に Next.js フロントエンドを npm + Node.js + Jest から Bun へ完全移行。部内サーバー本番も Bun 起動へ切替。テスト約6.1倍・ビルド約2.6倍・依存インストール約21倍・並列SSR約1.55倍） |
 | **主要言語** | **Python** | [myerp](#myerp), [Auto-X](#Auto-X), [genka-keisan](#genka-keisan), [jinji-db](#jinji-db), [camp](#camp), [udon-db](#udon-db)（バックエンド・自動化・データエンジニアリングの基幹） |
 | | **C++** | [QuickImageView](#QuickImageView) (Qt 6), [QuickMarkPDF](#QuickMarkPDF), [QuickFolderSize](#QuickFolderSize), [QuickFileCopy](#QuickFileCopy), [QuickDiskRescue](#QuickDiskRescue)（高速I/O、Win32、メモリ・ポインタ制御） |
 | | **C# (.NET 10)** | [QuickDock](#QuickDock)（Windowsデスクトップ常駐型ドッキングランチャー、WinForms / WPF）, [auto-window](#auto-window)（2026-12 に Python から全面移行。UIA3 / CDP 自動判別の Windows UI 自動化 + MCP サーバー） |
@@ -53,6 +52,7 @@ timeline
 | | **PowerShell / Bash** | [bunai-server](#bunai-server), [Auto-X](#Auto-X) (NAS entrypoint), [project-LLM](#project-LLM) |
 | | **SQL** | PostgreSQL / SQLite 向け DDL, DML, パフォーマンスクエリ, バックアップ自動化 |
 | **フロントエンド** | **React / Next.js (App Router)** | [camp](#camp) (Next.js standalone), [myerp](#myerp)（2026-12 に Bun 1.4 ランタイムへ完全移行）, [myDB](#myDB), [suuri-chat](#suuri-chat), [SNS Management](#SNS%20Management), [jugo-shoten-web](#jugo-shoten-web) |
+| | **Bun 1.4（JS ランタイム / パッケージ管理 / テスト）** | [myerp](#myerp)（2026-12 に Next.js フロントエンドを npm + Node.js + Jest から Bun へ完全移行。部内サーバー本番も Bun 起動へ切替。テスト約6.1倍・ビルド約2.6倍・依存インストール約21倍・並列SSR約1.55倍） |
 | | **Vite + React + PWA** | [FieldStyle2026](#FieldStyle2026)（PWA・最短ルートナビ・オフラインキャッシュ）, [jinji-db](#jinji-db) |
 | | **Qt 6 / QML** | [QuickImageView](#QuickImageView), [QuickFolderSize](#QuickFolderSize)（モダンデスクトップGUI、ハードウェアアクセラレーション） |
 | | **WPF / WinForms** | [QuickDock](#QuickDock)（Windowsネイティブ枠なし半透明ドックUI、ドラッグ＆ドロップ） |
