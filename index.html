@@ -953,7 +953,7 @@
     <div class="content-section" id="cards-section">
       <div class="section-title">
         <span data-i18n="sec_cards_title">🏆 6大中核ケイパビリティ領域 (Core Capabilities)</span>
-        <span class="section-badge" data-i18n="sec_cards_badge">17の代表的解決実績</span>
+        <span class="section-badge" data-i18n="sec_cards_badge">21の代表的解決実績</span>
       </div>
 
       <!-- Category Tabs -->
@@ -1289,6 +1289,82 @@
               <span class="tech-tag">Windows Shell</span>
             </div>
             <span class="project-pill">📁 QuickDock</span>
+          </div>
+        </div>
+
+        <!-- Card: jinji-db -->
+        <div class="cap-card" data-category="dx" style="--card-accent: #14b8a6;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX &amp; Data Engineering">業務基盤DX・基幹内製化</div>
+            <h2 class="cap-title" data-ja="Active Directory連携の人事リスト" data-en="Staff Directory Synced from Active Directory">Active Directory連携の人事リスト</h2>
+            <p class="cap-desc" data-ja="VBAマクロで作っていた人事リストを、Active Directoryから取得してPostgreSQLに蓄積するWebアプリへ置き換え、社内サーバーで常駐運用。閲覧専用ロールで公開し、毎日バックアップ。" data-en="Replaced a VBA-built staff list with a web app that pulls from Active Directory into PostgreSQL, running on a department server with a read-only role and daily backups.">VBAマクロで作っていた人事リストを、Active Directoryから取得してPostgreSQLに蓄積するWebアプリへ置き換え、社内サーバーで常駐運用。閲覧専用ロールで公開し、毎日バックアップ。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">Active Directory (ADSI)</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">React 19 / TanStack Table</span>
+              <span class="tech-tag">PostgreSQL 18</span>
+            </div>
+            <span class="project-pill">📁 jinji-db</span>
+          </div>
+        </div>
+
+        <!-- Card: AS400 -->
+        <div class="cap-card" data-category="dx" style="--card-accent: #eab308;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX &amp; Data Engineering">業務基盤DX・基幹内製化</div>
+            <h2 class="cap-title" data-ja="IBM i (AS/400) 基幹データの参照ポータル" data-en="Read Portal for IBM i (AS/400) Core Data">IBM i (AS/400) 基幹データの参照ポータル</h2>
+            <p class="cap-desc" data-ja="基幹機IBM iへjt400で接続するREST APIと画面を構築し、社内サーバーで公開。テーブルやカラムを日本語名で検索して中身を確認でき、Excelマクロの抽出ロジックもAPIとして再現。" data-en="Built a REST API and UI that connect to an IBM i core system through jt400, letting users search tables and columns by Japanese names and reproducing an Excel macro&#x27;s extraction logic as an API.">基幹機IBM iへjt400で接続するREST APIと画面を構築し、社内サーバーで公開。テーブルやカラムを日本語名で検索して中身を確認でき、Excelマクロの抽出ロジックもAPIとして再現。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">IBM i / jt400</span>
+              <span class="tech-tag">Java / Spring Boot 3.5</span>
+              <span class="tech-tag">React / TypeScript</span>
+              <span class="tech-tag">OpenAPI</span>
+            </div>
+            <span class="project-pill">📁 AS400</span>
+          </div>
+        </div>
+
+        <!-- Card: shadowing-lab -->
+        <div class="cap-card" data-category="web" style="--card-accent: #8b5cf6;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="モダンWeb・SaaS" data-en="Modern Web &amp; Fullstack SaaS">モダンWeb・SaaS</div>
+            <h2 class="cap-title" data-ja="音声認識で採点する英語シャドーイングアプリ" data-en="English Shadowing App Scored by Speech Recognition">音声認識で採点する英語シャドーイングアプリ</h2>
+            <p class="cap-desc" data-ja="リンキングや弱形の聞き取りと発話を練習するWebアプリを公開。事前生成した合成音声を再生し、ブラウザの音声認識で発話を採点。成績はSupabaseで複数端末に共有。" data-en="A public web app for practicing linking and reductions: pre-generated TTS audio, scoring via the browser&#x27;s speech recognition, and progress shared across devices through Supabase.">リンキングや弱形の聞き取りと発話を練習するWebアプリを公開。事前生成した合成音声を再生し、ブラウザの音声認識で発話を採点。成績はSupabaseで複数端末に共有。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">FastAPI on Vercel</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Web Speech API</span>
+              <span class="tech-tag">TTS</span>
+            </div>
+            <span class="project-pill">📁 shadowing-lab</span>
+          </div>
+        </div>
+
+        <!-- Card: camp -->
+        <div class="cap-card" data-category="web" style="--card-accent: #22c55e;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="モダンWeb・SaaS" data-en="Modern Web &amp; Fullstack SaaS">モダンWeb・SaaS</div>
+            <h2 class="cap-title" data-ja="Excelの台帳を自宅NASのWebアプリへ移行" data-en="From Spreadsheets to a Self-Hosted Web App">Excelの台帳を自宅NASのWebアプリへ移行</h2>
+            <p class="cap-desc" data-ja="123シートあったキャンプ用品と記録の台帳を、自宅NASのPostgreSQLとNext.jsの画面へ移行して本番運用。Cloudflare Accessで本人だけに公開し、毎日の自動バックアップは14世代保持。" data-en="Moved a 123-sheet camping gear and trip workbook to PostgreSQL and Next.js on a home NAS, in production behind Cloudflare Access with 14 generations of daily backups.">123シートあったキャンプ用品と記録の台帳を、自宅NASのPostgreSQLとNext.jsの画面へ移行して本番運用。Cloudflare Accessで本人だけに公開し、毎日の自動バックアップは14世代保持。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">Next.js 16</span>
+              <span class="tech-tag">PostgreSQL 16</span>
+              <span class="tech-tag">Cloudflare Access</span>
+              <span class="tech-tag">Docker Compose</span>
+            </div>
+            <span class="project-pill">📁 camp</span>
           </div>
         </div>
 
@@ -2387,7 +2463,7 @@
         stat_commits: "総Gitコミット数",
         stat_caps: "獲得中核ケイパビリティ領域",
         sec_cards_title: "🏆 6大中核ケイパビリティ領域 (Core Capabilities)",
-        sec_cards_badge: "17の代表的解決実績",
+        sec_cards_badge: "21の代表的解決実績",
         tab_all: "✨ すべて表示",
         tab_infra: "🌐 サーバー・インフラ",
         tab_dx: "🏢 業務基盤DX・EDI",
@@ -2444,7 +2520,7 @@
         stat_commits: "Total Git Commits",
         stat_caps: "Core Capability Areas",
         sec_cards_title: "🏆 Core Engineering Capabilities",
-        sec_cards_badge: "17 Key Engineering Achievements",
+        sec_cards_badge: "21 Key Engineering Achievements",
         tab_all: "✨ Show All",
         tab_infra: "🌐 Servers & Infra",
         tab_dx: "🏢 Enterprise DX & EDI",
