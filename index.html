@@ -959,89 +959,31 @@
       <!-- Category Tabs -->
       <div class="tabs-container" id="categoryTabs">
         <button class="tab-btn active" onclick="filterCards('all', this)" data-i18n="tab_all">✨ すべて表示</button>
-        <button class="tab-btn" onclick="filterCards('infra', this)" data-i18n="tab_infra">🌐 自宅NAS・クラウド</button>
+        <button class="tab-btn" onclick="filterCards('infra', this)" data-i18n="tab_infra">🌐 サーバー・インフラ</button>
         <button class="tab-btn" onclick="filterCards('dx', this)" data-i18n="tab_dx">🏢 業務基盤DX・EDI</button>
-        <button class="tab-btn" onclick="filterCards('native', this)" data-i18n="tab_native">⚡ 超高速C++/C#</button>
+        <button class="tab-btn" onclick="filterCards('native', this)" data-i18n="tab_native">⚡ ネイティブ (C++/C#/Go)</button>
         <button class="tab-btn" onclick="filterCards('web', this)" data-i18n="tab_web">💻 モダンWeb・SaaS</button>
-        <button class="tab-btn" onclick="filterCards('ai', this)" data-i18n="tab_ai">🤖 自律AIエージェント</button>
+        <button class="tab-btn" onclick="filterCards('ai', this)" data-i18n="tab_ai">🤖 AI連携・MCP</button>
         <button class="tab-btn" onclick="filterCards('rpa', this)" data-i18n="tab_rpa">🚀 脱商用RPA・自動化</button>
       </div>
 
       <!-- Cards Grid -->
       <div class="cards-grid" id="cardsGrid">
 
-        <!-- Card: Auto-X NAS & Infra -->
-        <div class="cap-card" data-category="infra" style="--card-accent: #06b6d4;">
-          <div class="cap-header">
-            <div class="cap-category" data-ja="自宅NAS・クラウド・公開Web" data-en="Self-Hosted NAS & Cloud">自宅NAS・クラウド・公開Web</div>
-            <h2 class="cap-title" data-ja="自宅QNAP NAS上でのDocker+PostgreSQL常時稼働基盤" data-en="24/7 Docker + PostgreSQL Platform on Home QNAP NAS">自宅QNAP NAS上でのDocker+PostgreSQL常時稼働基盤</h2>
-            <p class="cap-desc" data-ja="初期はGitHub Actionsで自動実行していた処理を、データ主権と自律運用のため自宅NASへ完全移行。PostgreSQL 16、自動Worker、Web UI、Cloudflare Tunnelをコンテナ化し24時間安定稼働。" data-en="Migrated cloud batch jobs to on-premise QNAP NAS for data sovereignty. Containerized PostgreSQL 16, auto-worker, web UI, and Cloudflare Tunnel for stable 24/7 execution.">初期はGitHub Actionsで自動実行していた処理を、データ主権と自律運用のため自宅NASへ完全移行。PostgreSQL 16、自動Worker、Web UI、Cloudflare Tunnelをコンテナ化し24時間安定稼働。</p>
-          </div>
-          <div class="cap-tech-section">
-            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
-            <div class="tech-tags">
-              <span class="tech-tag">QNAP NAS</span>
-              <span class="tech-tag">Docker Compose</span>
-              <span class="tech-tag">PostgreSQL 16</span>
-              <span class="tech-tag">Cloudflare Tunnel</span>
-            </div>
-            <span class="project-pill">📁 Auto-X</span>
-          </div>
-        </div>
-
-        <!-- Card: campDB -->
-        <div class="cap-card" data-category="infra" style="--card-accent: #3b82f6;">
-          <div class="cap-header">
-            <div class="cap-category" data-ja="自宅NAS・クラウド・公開Web" data-en="Self-Hosted NAS & Cloud">自宅NAS・クラウド・公開Web</div>
-            <h2 class="cap-title" data-ja="Cloudflare Access ゼロトラスト自前SaaS運用" data-en="Cloudflare Access Zero-Trust Self-Hosted SaaS">Cloudflare Access ゼロトラスト自前SaaS運用</h2>
-            <p class="cap-desc" data-ja="自宅QNAP NAS上にPostgreSQL 16、Next.js standalone、14世代自動バックアップをDocker構築。ポート開放不要のCloudflare Tunnelと個人認証Accessで完全セキュアに外部公開（64+コミット）。" data-en="Built self-hosted SaaS with PostgreSQL 16, Next.js standalone, and 14-generation automated backups on QNAP NAS. Securely exposed via Cloudflare Access Zero Trust without port forwarding.">自宅QNAP NAS上にPostgreSQL 16、Next.js standalone、14世代自動バックアップをDocker構築。ポート開放不要のCloudflare Tunnelと個人認証Accessで完全セキュアに外部公開（64+コミット）。</p>
-          </div>
-          <div class="cap-tech-section">
-            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
-            <div class="tech-tags">
-              <span class="tech-tag">Cloudflare Access</span>
-              <span class="tech-tag">Next.js standalone</span>
-              <span class="tech-tag">Docker Compose</span>
-              <span class="tech-tag">pg_dump自動化</span>
-            </div>
-            <span class="project-pill">📁 camp (campDB)</span>
-          </div>
-        </div>
-
-        <!-- Card: FieldStyle2026 -->
-        <div class="cap-card" data-category="infra" style="--card-accent: #10b981;">
-          <div class="cap-header">
-            <div class="cap-category" data-ja="自宅NAS・クラウド・公開Web" data-en="Self-Hosted NAS & Cloud">自宅NAS・クラウド・公開Web</div>
-            <h2 class="cap-title" data-ja="展示会ナビPWAのVercel本番公開" data-en="Exhibition Shortest-Path Navigation PWA on Vercel">展示会ナビPWAのVercel本番公開</h2>
-            <p class="cap-desc" data-ja="日本最大のアウトドア展示会向け最短周回ルート探索アプリを開発。Service Workerによるオフラインキャッシュ、レスポンシブUI、Vercel CI/CDで一般公開本番運用。" data-en="Developed shortest route tour navigation app for Japan's largest outdoor exhibition. Features Service Worker offline caching, responsive UI, and automated CI/CD on Vercel.">日本最大のアウトドア展示会向け最短周回ルート探索アプリを開発。Service Workerによるオフラインキャッシュ、レスポンシブUI、Vercel CI/CDで一般公開本番運用。</p>
-          </div>
-          <div class="cap-tech-section">
-            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
-            <div class="tech-tags">
-              <span class="tech-tag">Vite</span>
-              <span class="tech-tag">React / TypeScript</span>
-              <span class="tech-tag">PWA / Service Worker</span>
-              <span class="tech-tag">Vercel Deploy</span>
-            </div>
-            <span class="project-pill">📁 FieldStyle2026</span>
-          </div>
-        </div>
-
         <!-- Card: genka-keisan -->
         <div class="cap-card" data-category="dx" style="--card-accent: #06b6d4;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX & Data Engineering">業務基盤DX・基幹内製化</div>
-            <h2 class="cap-title" data-ja="Excel/VBA見積業務の完全Web化" data-en="Replacing Legacy Excel/VBA Estimation with Modern Web">Excel/VBA見積業務の完全Web化</h2>
-            <p class="cap-desc" data-ja="長年属人化していた製造部門の原価見積マクロを、FastAPI＋PostgreSQLのWebシステムへ刷新。さらに見積エンジン本体と購入実績取込・購入履歴ビューアをGo（Huma v2 / chi / pgx）へ移植し、採用単価の出典と計算根拠を追跡可能に。計算ミスゼロ化と大幅な時間短縮を達成。" data-en="Replaced deeply personalized Excel quotation macros with an enterprise web app powered by FastAPI and PostgreSQL, then ported the estimation engine, purchase-history importer and viewer to Go (Huma v2 / chi / pgx) with traceable price sources, eliminating human calculation errors and slashing processing time.">長年属人化していた製造部門の原価見積マクロを、FastAPI＋PostgreSQLのWebシステムへ刷新。さらに見積エンジン本体と購入実績取込・購入履歴ビューアをGo（Huma v2 / chi / pgx）へ移植し、採用単価の出典と計算根拠を追跡可能に。計算ミスゼロ化と大幅な時間短縮を達成。</p>
+            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX &amp; Data Engineering">業務基盤DX・基幹内製化</div>
+            <h2 class="cap-title" data-ja="Excel/VBA原価見積業務の完全Web化" data-en="Replacing Excel/VBA Cost Estimation with a Web System">Excel/VBA原価見積業務の完全Web化</h2>
+            <p class="cap-desc" data-ja="属人化していた原価見積マクロを内製Webシステムへ刷新し、社内サーバーで運用中。見積エンジンと購入実績の取込・履歴ビューアはGoへ移植し、採用単価の出典と計算根拠を追跡できる。共有フォルダの原本は毎日自動で取り込む。" data-en="Replaced person-dependent cost estimation macros with an in-house web system now running on a department server. The engine, purchase-history importer and viewer were ported to Go, every adopted unit price is traceable to its source, and source files are imported daily.">属人化していた原価見積マクロを内製Webシステムへ刷新し、社内サーバーで運用中。見積エンジンと購入実績の取込・履歴ビューアはGoへ移植し、採用単価の出典と計算根拠を追跡できる。共有フォルダの原本は毎日自動で取り込む。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">FastAPI</span>
-              <span class="tech-tag">Go (Huma v2)</span>
+              <span class="tech-tag">Go (Huma v2 / pgx)</span>
+              <span class="tech-tag">Python / FastAPI</span>
               <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">SQL Tuning</span>
-              <span class="tech-tag">Excel Elimination</span>
+              <span class="tech-tag">pg_trgm</span>
             </div>
             <span class="project-pill">📁 genka-keisan</span>
           </div>
@@ -1050,247 +992,303 @@
         <!-- Card: chumonsho-2seikan -->
         <div class="cap-card" data-category="dx" style="--card-accent: #06b6d4;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX & Data Engineering">業務基盤DX・基幹内製化</div>
-            <h2 class="cap-title" data-ja="大手自動車調達EDI固定長電文の自動解析" data-en="Automated Automotive Procurement EDI Parser">大手自動車調達EDI固定長電文の自動解析</h2>
-            <p class="cap-desc" data-ja="Shift_JIS固定長テキスト電文を自動パース。ミッションクリティカルな受発注データを正規化しPostgreSQLへ格納する高信頼バッチ基盤（100+コミットで進化中）。" data-en="High-reliability batch pipeline parsing complex Shift_JIS fixed-length automotive EDI orders, normalizing procurement records into relational PostgreSQL schemas (100+ commits).">Shift_JIS固定長テキスト電文を自動パース。ミッションクリティカルな受発注データを正規化しPostgreSQLへ格納する高信頼バッチ基盤（100+コミットで進化中）。</p>
+            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX &amp; Data Engineering">業務基盤DX・基幹内製化</div>
+            <h2 class="cap-title" data-ja="調達EDI固定長電文の自動取込とビューア" data-en="Automated Procurement EDI Ingestion &amp; Viewer">調達EDI固定長電文の自動取込とビューア</h2>
+            <p class="cap-desc" data-ja="Shift_JIS固定長の調達EDIファイルを常駐ワーカーが自動で解析し、PostgreSQLへ正規化して格納。SHA-256で二重取込を防ぎ、失敗ファイルは自動で隔離。利用者はブラウザで5帳票を検索するだけで済む。" data-en="A resident worker parses fixed-length Shift_JIS procurement EDI files into normalized PostgreSQL tables, blocks duplicate imports by SHA-256 and quarantines failures. Users just search five document types in the browser.">Shift_JIS固定長の調達EDIファイルを常駐ワーカーが自動で解析し、PostgreSQLへ正規化して格納。SHA-256で二重取込を防ぎ、失敗ファイルは自動で隔離。利用者はブラウザで5帳票を検索するだけで済む。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">Python (Encoding / Binary)</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Shift_JIS固定長パース</span>
               <span class="tech-tag">PostgreSQL</span>
-              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">自動監視ワーカー</span>
             </div>
             <span class="project-pill">📁 chumonsho-2seikan</span>
           </div>
         </div>
 
-        <!-- Card: buhin-jisseki -->
-        <div class="cap-card" data-category="dx" style="--card-accent: #06b6d4;">
+        <!-- Card: kako-denpyo -->
+        <div class="cap-card" data-category="dx" style="--card-accent: #f97316;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX & Data Engineering">業務基盤DX・基幹内製化</div>
-            <h2 class="cap-title" data-ja="購入部品原価実績DB 読取専用セキュアREST API" data-en="Secure Read-Only Procurement Cost REST API">購入部品原価実績DB 読取専用セキュアREST API</h2>
-            <p class="cap-desc" data-ja="社内原価実績DBを安全に外部連携。TypeScript + Fastify による接続プール制御・ループバック限定・読取専用ロールで堅牢な内製APIを構築。" data-en="Secure read-only REST API built with Fastify and TypeScript, featuring strict loopback binding, connection pool limits, and read-only database roles for audit compliance.">社内原価実績DBを安全に外部連携。TypeScript + Fastify による接続プール制御・ループバック限定・読取専用ロールで堅牢な内製APIを構築。</p>
+            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX &amp; Data Engineering">業務基盤DX・基幹内製化</div>
+            <h2 class="cap-title" data-ja="Rust＋DuckDBで218万件の過去伝票を高速検索" data-en="Rust + DuckDB Search over 2.18M Past Vouchers">Rust＋DuckDBで218万件の過去伝票を高速検索</h2>
+            <p class="cap-desc" data-ja="月次Excelに分かれた218万件超の伝票を、Rust単一バイナリ（Axum / calamine）とDuckDBで検索可能に。夜間取込は世代ファイル方式で、Webサーバーを止めずにデータを切り替える。" data-en="Made 2.18M+ vouchers scattered across monthly Excel files searchable with a single Rust binary (Axum / calamine) and DuckDB. Nightly imports swap data generations without stopping the web server.">月次Excelに分かれた218万件超の伝票を、Rust単一バイナリ（Axum / calamine）とDuckDBで検索可能に。夜間取込は世代ファイル方式で、Webサーバーを止めずにデータを切り替える。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">TypeScript</span>
-              <span class="tech-tag">Fastify</span>
-              <span class="tech-tag">node-postgres</span>
-              <span class="tech-tag">React / Vite</span>
+              <span class="tech-tag">Rust</span>
+              <span class="tech-tag">Axum</span>
+              <span class="tech-tag">DuckDB</span>
+              <span class="tech-tag">calamine</span>
             </div>
-            <span class="project-pill">📁 buhin-jisseki</span>
+            <span class="project-pill">📁 kako-denpyo</span>
           </div>
         </div>
 
-        <!-- Card: bunai-server -->
-        <div class="cap-card" data-category="dx" style="--card-accent: #06b6d4;">
+        <!-- Card: shisaku-clone -->
+        <div class="cap-card" data-category="dx" style="--card-accent: #38bdf8;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX & Data Engineering">業務基盤DX・基幹内製化</div>
-            <h2 class="cap-title" data-ja="部門専用PostgreSQLサーバー自動構築" data-en="Automated On-Premise PostgreSQL Server Provisioning">部門専用PostgreSQLサーバー自動構築</h2>
-            <p class="cap-desc" data-ja="PowerShellによる無人セットアップ、ロール・権限分離、Power Automate連携、IT部門向け申請手順まで完備した部内データ基盤のプロビジョニング。" data-en="Automated on-premise PostgreSQL database provisioning using PowerShell, complete with role isolation, Power Automate integration, and security application documentation.">PowerShellによる無人セットアップ、ロール・権限分離、Power Automate連携、IT部門向け申請手順まで完備した部内データ基盤のプロビジョニング。</p>
+            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX &amp; Data Engineering">業務基盤DX・基幹内製化</div>
+            <h2 class="cap-title" data-ja="Adobe AIR基幹システムのモダン再構築" data-en="Modernizing a Legacy Adobe AIR Core System">Adobe AIR基幹システムのモダン再構築</h2>
+            <p class="cap-desc" data-ja="SWFを解析して全108画面の仕様を抽出し、Go APサーバー＋React 19で再構築して社内サーバーに配備。本番SQL Serverは4層防御の完全読取専用とし、更新操作は独立したPostgreSQLへ分離。" data-en="Extracted the specs of all 108 screens by analyzing the SWF, then rebuilt them with a Go application server and React 19. The production SQL Server is read-only behind four layers of protection; writes go to a separate PostgreSQL sandbox.">SWFを解析して全108画面の仕様を抽出し、Go APサーバー＋React 19で再構築して社内サーバーに配備。本番SQL Serverは4層防御の完全読取専用とし、更新操作は独立したPostgreSQLへ分離。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">PowerShell</span>
-              <span class="tech-tag">PostgreSQL Admin</span>
-              <span class="tech-tag">Security Design</span>
+              <span class="tech-tag">Go (OpenAPI 3.1)</span>
+              <span class="tech-tag">React 19 / TanStack</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">SWF解析</span>
             </div>
-            <span class="project-pill">📁 bunai-server</span>
+            <span class="project-pill">📁 shisaku-clone</span>
           </div>
         </div>
 
-        <!-- Card: jinji-db -->
-        <div class="cap-card" data-category="dx" style="--card-accent: #06b6d4;">
+        <!-- Card: konyu-buhin -->
+        <div class="cap-card" data-category="dx" style="--card-accent: #ef4444;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX & Data Engineering">業務基盤DX・基幹内製化</div>
-            <h2 class="cap-title" data-ja="Active Directory連携・人事マスタ自動同期" data-en="Active Directory Integration & HR Master Sync">Active Directory連携・人事マスタ自動同期</h2>
-            <p class="cap-desc" data-ja="社内Active Directory (AD) から社員・組織マスタを自動巡回取得。VBAから脱却し、最新の組織情報をReact＋FastAPI画面で瞬時に検索可能に。" data-en="Automated employee and organizational directory crawler integrating with Active Directory LDAP, syncing real-time staff masters to React and FastAPI dashboards.">社内Active Directory (AD) から社員・組織マスタを自動巡回取得。VBAから脱却し、最新の組織情報をReact＋FastAPI画面で瞬時に検索可能に。</p>
-          </div>
-          <div class="cap-tech-section">
-            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
-            <div class="tech-tags">
-              <span class="tech-tag">LDAP / AD Sync</span>
-              <span class="tech-tag">React / Vite</span>
-              <span class="tech-tag">FastAPI</span>
-              <span class="tech-tag">PostgreSQL</span>
-            </div>
-            <span class="project-pill">📁 jinji-db</span>
-          </div>
-        </div>
-
-        <!-- Card: Spring-boot -->
-        <div class="cap-card" data-category="dx" style="--card-accent: #06b6d4;">
-          <div class="cap-header">
-            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX & Data Engineering">業務基盤DX・基幹内製化</div>
-            <h2 class="cap-title" data-ja="同一APIをFastAPI・Fastify・Spring Bootの3系統で実装・比較" data-en="One API, Three Stacks: FastAPI, Fastify and Spring Boot">同一APIをFastAPI・Fastify・Spring Bootの3系統で実装・比較</h2>
-            <p class="cap-desc" data-ja="購入実績DBを参照する同一REST APIを、Python (FastAPI)・TypeScript (Fastify)・Java 25 (Spring Boot 3.5 + Gradle) の3言語で実装。DTO・金額型（BigDecimal）・DBアクセス・トランザクション・例外処理の違いを比較表に整理。" data-en="Implemented the same REST API over a purchase-history database in Python (FastAPI), TypeScript (Fastify) and Java 25 (Spring Boot 3.5 + Gradle), and documented how DTOs, monetary types (BigDecimal), DB access, transactions and error handling differ.">購入実績DBを参照する同一REST APIを、Python (FastAPI)・TypeScript (Fastify)・Java 25 (Spring Boot 3.5 + Gradle) の3言語で実装。DTO・金額型（BigDecimal）・DBアクセス・トランザクション・例外処理の違いを比較表に整理。</p>
+            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX &amp; Data Engineering">業務基盤DX・基幹内製化</div>
+            <h2 class="cap-title" data-ja="Java 25 × Spring Bootの類似部品価格検索" data-en="Similar-Part Price Finder with Java 25 &amp; Spring Boot">Java 25 × Spring Bootの類似部品価格検索</h2>
+            <p class="cap-desc" data-ja="4種類の実績データを横断し、過去の類似部品の購入価格を平均・中央値・95%信頼区間つきで提示するWebアプリを常駐運用。読取専用接続とstatement_timeoutで本番DBを保護。" data-en="An always-on web app that searches four sources of historical records and shows similar-part prices with mean, median and 95% confidence intervals, protecting the database with read-only sessions and statement timeouts.">4種類の実績データを横断し、過去の類似部品の購入価格を平均・中央値・95%信頼区間つきで提示するWebアプリを常駐運用。読取専用接続とstatement_timeoutで本番DBを保護。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
               <span class="tech-tag">Java 25</span>
               <span class="tech-tag">Spring Boot 3.5</span>
-              <span class="tech-tag">Gradle</span>
+              <span class="tech-tag">Gradle (Kotlin DSL)</span>
               <span class="tech-tag">PostgreSQL</span>
             </div>
-            <span class="project-pill">📁 Spring-boot</span>
+            <span class="project-pill">📁 konyu-buhin</span>
           </div>
         </div>
 
-        <!-- Card: QuickImageView -->
-        <div class="cap-card" data-category="native" style="--card-accent: #f43f5e;">
+        <!-- Card: production-plan -->
+        <div class="cap-card" data-category="dx" style="--card-accent: #a855f7;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="超高速C++/C#・低レイヤ" data-en="High-Performance Native & Low-Level">超高速C++/C#・低レイヤ</div>
-            <h2 class="cap-title" data-ja="Qt 6 / QML によるGPU画像ビューア" data-en="Qt 6 / QML GPU-Accelerated Image Viewer">Qt 6 / QML によるGPU画像ビューア</h2>
-            <p class="cap-desc" data-ja="C++とQt Quick/QMLを組み合わせ、DirectX/OpenGLハードウェアアクセラレーションを活用。大容量RAW/JPEG画像を遅延ゼロ・秒間60fpsでスムーズ拡大表示。" data-en="Ultra-fast native image viewer built with C++17 and Qt 6 / QML, harnessing DirectX/OpenGL hardware acceleration for silky smooth 60fps zooming on large RAW images.">C++とQt Quick/QMLを組み合わせ、DirectX/OpenGLハードウェアアクセラレーションを活用。大容量RAW/JPEG画像を遅延ゼロ・秒間60fpsでスムーズ拡大表示。</p>
+            <div class="cap-category" data-ja="業務基盤DX・基幹内製化" data-en="Enterprise DX &amp; Data Engineering">業務基盤DX・基幹内製化</div>
+            <h2 class="cap-title" data-ja="生産計画システムを2系統の技術で実装" data-en="Production Planning System in Two Tech Stacks">生産計画システムを2系統の技術で実装</h2>
+            <p class="cap-desc" data-ja="出荷納期から工程を逆算配置する生産計画システムを、PHP 8.4/Laravel版と、Go＋Reactの単一バイナリ版の2系統で実装し、どちらも社内サーバーで稼働。権限分離と監査ログを装備。" data-en="Built a production planner that schedules processes backward from ship dates twice: a PHP 8.4 / Laravel edition and a Go + React single-binary edition, both running in-house with role separation and audit logs.">出荷納期から工程を逆算配置する生産計画システムを、PHP 8.4/Laravel版と、Go＋Reactの単一バイナリ版の2系統で実装し、どちらも社内サーバーで稼働。権限分離と監査ログを装備。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">C++17/20</span>
-              <span class="tech-tag">Qt 6 / QML</span>
-              <span class="tech-tag">CMake</span>
-              <span class="tech-tag">GPU Rendering</span>
+              <span class="tech-tag">PHP 8.4 / Laravel 12</span>
+              <span class="tech-tag">Livewire</span>
+              <span class="tech-tag">Go + React</span>
+              <span class="tech-tag">RBAC / 監査ログ</span>
             </div>
-            <span class="project-pill">📁 QuickImageView</span>
+            <span class="project-pill">📁 production-plan</span>
           </div>
         </div>
 
-        <!-- Card: QuickDock -->
-        <div class="cap-card" data-category="native" style="--card-accent: #a855f7;">
+        <!-- Card: uipath-tools -->
+        <div class="cap-card" data-category="rpa" style="--card-accent: #f59e0b;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="超高速C++/C#・低レイヤ" data-en="High-Performance Native & Low-Level">超高速C++/C#・低レイヤ</div>
-            <h2 class="cap-title" data-ja="C# (.NET 10) Windows常駐フローティングドック" data-en="C# (.NET 10) Windows Floating Dock Launcher">C# (.NET 10) Windows常駐フローティングドック</h2>
-            <p class="cap-desc" data-ja="最新.NET 10とWPF/WinFormsを使用。半透明グラスモーフィズムUI、画面端自動格納、ドラッグ＆ドロップ登録を備えた自前ランチャー。" data-en="Windows desktop floating launcher built with latest .NET 10 and WPF/WinForms, featuring glassmorphism translucency, edge-auto-hide, and drag-and-drop registration.">最新.NET 10とWPF/WinFormsを使用。半透明グラスモーフィズムUI、画面端自動格納、ドラッグ＆ドロップ登録を備えた自前ランチャー。</p>
+            <div class="cap-category" data-ja="脱商用RPA・ハイパー自動化" data-en="Custom Hyper-Automation &amp; RPA">脱商用RPA・ハイパー自動化</div>
+            <h2 class="cap-title" data-ja="商用RPAをGoのサーバー自動実行へ置き換え" data-en="Replacing Commercial RPA with Go Server Jobs">商用RPAをGoのサーバー自動実行へ置き換え</h2>
+            <p class="cap-desc" data-ja="UiPath/PADと多数のマクロに依存した3業務を、DB直結のGo単一バイナリ＋Web管理画面＋定時実行に刷新して配備。手配指示漏れ対応は約30分〜1時間の処理を約1.2秒に短縮。" data-en="Rebuilt three workflows that relied on UiPath / Power Automate Desktop and many macros as DB-direct Go binaries with a web console and scheduled runs. One job dropped from 30-60 minutes to about 1.2 seconds.">UiPath/PADと多数のマクロに依存した3業務を、DB直結のGo単一バイナリ＋Web管理画面＋定時実行に刷新して配備。手配指示漏れ対応は約30分〜1時間の処理を約1.2秒に短縮。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">C# (.NET 10)</span>
-              <span class="tech-tag">WPF / XAML</span>
-              <span class="tech-tag">WinForms</span>
-              <span class="tech-tag">Windows API</span>
+              <span class="tech-tag">Go (go:embed)</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">脱RPA / 脱VBA</span>
+              <span class="tech-tag">定時自動実行</span>
             </div>
-            <span class="project-pill">📁 QuickDock</span>
+            <span class="project-pill">📁 uipath-tools</span>
+          </div>
+        </div>
+
+        <!-- Card: myerp -->
+        <div class="cap-card" data-category="ai" style="--card-accent: #8b5cf6;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="AIエージェント・次世代連携" data-en="AI Agents &amp; Integration">AIエージェント・次世代連携</div>
+            <h2 class="cap-title" data-ja="AIと会話で計画を調整できる生産管理ERP" data-en="Manufacturing ERP with Conversational Planning">AIと会話で計画を調整できる生産管理ERP</h2>
+            <p class="cap-desc" data-ja="Rust（Axum / SQLx）のAPIとNext.js（Bun）の画面で構成し、社内サーバーで稼働。計画チャットと自作MCPサーバーを備え、AIクライアントから作業の検索・日程の参照・工程の移動ができる。" data-en="A running ERP with a Rust (Axum / SQLx) API and a Next.js frontend on Bun. A planning chat and a custom MCP server let AI clients search work, read schedules and move processes.">Rust（Axum / SQLx）のAPIとNext.js（Bun）の画面で構成し、社内サーバーで稼働。計画チャットと自作MCPサーバーを備え、AIクライアントから作業の検索・日程の参照・工程の移動ができる。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">Rust / Axum</span>
+              <span class="tech-tag">Next.js 16 / Bun</span>
+              <span class="tech-tag">MCP Server</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+            <span class="project-pill">📁 myerp</span>
+          </div>
+        </div>
+
+        <!-- Card: bunai-server -->
+        <div class="cap-card" data-category="infra" style="--card-accent: #10b981;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="サーバー・インフラ・監視" data-en="Servers, Infrastructure &amp; Monitoring">サーバー・インフラ・監視</div>
+            <h2 class="cap-title" data-ja="部内サーバーに社内アプリ基盤を構築" data-en="In-House Application Platform on a Department Server">部内サーバーに社内アプリ基盤を構築</h2>
+            <p class="cap-desc" data-ja="Windows Server上にPostgreSQL 18、Nginxのポータル、タスクスケジューラ常駐を組み合わせ、複数の内製Webアプリを短いURLで公開。PowerShell（WinRM）で配備し、ロールごとに権限を分離。" data-en="Hosts multiple in-house web apps behind short URLs on Windows Server using PostgreSQL 18, an Nginx portal and Task Scheduler services, deployed over WinRM with PowerShell and separated database roles.">Windows Server上にPostgreSQL 18、Nginxのポータル、タスクスケジューラ常駐を組み合わせ、複数の内製Webアプリを短いURLで公開。PowerShell（WinRM）で配備し、ロールごとに権限を分離。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">Windows Server</span>
+              <span class="tech-tag">PostgreSQL 18</span>
+              <span class="tech-tag">Nginx</span>
+              <span class="tech-tag">PowerShell / WinRM</span>
+            </div>
+            <span class="project-pill">📁 bunai-server</span>
+          </div>
+        </div>
+
+        <!-- Card: gleam (BEAM Watch) -->
+        <div class="cap-card" data-category="infra" style="--card-accent: #a78bfa;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="サーバー・インフラ・監視" data-en="Servers, Infrastructure &amp; Monitoring">サーバー・インフラ・監視</div>
+            <h2 class="cap-title" data-ja="Gleam/BEAMの並行処理で社内アプリを死活監視" data-en="Concurrent Uptime Monitoring with Gleam on BEAM">Gleam/BEAMの並行処理で社内アプリを死活監視</h2>
+            <p class="cap-desc" data-ja="ヘッドレスEdgeで実際にページを開いて表示を確認する監視ツールを、GleamとBEAMの軽量プロセスで実装して常駐運用。遅いURLがあっても他の結果表示を止めず、履歴はSQLiteに保存。" data-en="A resident monitor written in Gleam that opens each page in headless Edge to confirm it renders. BEAM workers keep slow URLs from blocking others, and history is stored in SQLite.">ヘッドレスEdgeで実際にページを開いて表示を確認する監視ツールを、GleamとBEAMの軽量プロセスで実装して常駐運用。遅いURLがあっても他の結果表示を止めず、履歴はSQLiteに保存。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">Gleam</span>
+              <span class="tech-tag">Erlang / BEAM</span>
+              <span class="tech-tag">Wisp / Mist</span>
+              <span class="tech-tag">SQLite</span>
+            </div>
+            <span class="project-pill">📁 gleam (BEAM Watch)</span>
+          </div>
+        </div>
+
+        <!-- Card: Auto-X -->
+        <div class="cap-card" data-category="infra" style="--card-accent: #06b6d4;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="サーバー・インフラ・監視" data-en="Servers, Infrastructure &amp; Monitoring">サーバー・インフラ・監視</div>
+            <h2 class="cap-title" data-ja="自宅QNAP NASのDocker常時稼働基盤" data-en="24/7 Docker Platform on a Home QNAP NAS">自宅QNAP NASのDocker常時稼働基盤</h2>
+            <p class="cap-desc" data-ja="GitHub Actionsで動かしていた自動投稿と分析を自宅NASへ移行。PostgreSQL、常駐Worker、Web UI、Cloudflare Tunnelをコンテナ化し、Playwrightによる投稿とメトリクス収集を継続運用。" data-en="Moved auto-posting and analytics from GitHub Actions to a home NAS, containerizing PostgreSQL, a resident worker, a web UI and Cloudflare Tunnel, with Playwright handling posting and metrics.">GitHub Actionsで動かしていた自動投稿と分析を自宅NASへ移行。PostgreSQL、常駐Worker、Web UI、Cloudflare Tunnelをコンテナ化し、Playwrightによる投稿とメトリクス収集を継続運用。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">Docker Compose</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Playwright</span>
+              <span class="tech-tag">Cloudflare Tunnel</span>
+            </div>
+            <span class="project-pill">📁 Auto-X</span>
+          </div>
+        </div>
+
+        <!-- Card: FieldStyle2026 -->
+        <div class="cap-card" data-category="web" style="--card-accent: #10b981;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="モダンWeb・SaaS" data-en="Modern Web &amp; Fullstack SaaS">モダンWeb・SaaS</div>
+            <h2 class="cap-title" data-ja="展示会ナビPWAの一般公開" data-en="Public Exhibition Navigation PWA">展示会ナビPWAの一般公開</h2>
+            <p class="cap-desc" data-ja="屋外展示会の来場者向けに、ブース検索と会場ナビのスマホアプリを開発して公開。Service Workerでオフラインでも使え、Vercelで本番運用。" data-en="Built and published a smartphone booth search and venue navigation app for an outdoor exhibition, usable offline via Service Worker and running in production on Vercel.">屋外展示会の来場者向けに、ブース検索と会場ナビのスマホアプリを開発して公開。Service Workerでオフラインでも使え、Vercelで本番運用。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">Vite</span>
+              <span class="tech-tag">React / TypeScript</span>
+              <span class="tech-tag">PWA / Service Worker</span>
+              <span class="tech-tag">Vercel</span>
+            </div>
+            <span class="project-pill">📁 FieldStyle2026</span>
+          </div>
+        </div>
+
+        <!-- Card: dramlog -->
+        <div class="cap-card" data-category="web" style="--card-accent: #f97316;">
+          <div class="cap-header">
+            <div class="cap-category" data-ja="モダンWeb・SaaS" data-en="Modern Web &amp; Fullstack SaaS">モダンWeb・SaaS</div>
+            <h2 class="cap-title" data-ja="バーのQRメニューをCloudflareエッジで運用" data-en="QR Menu for a Bar on the Cloudflare Edge">バーのQRメニューをCloudflareエッジで運用</h2>
+            <p class="cap-desc" data-ja="実在のバー向けに、席のQRから開くデジタルメニューとドリンク管理を開発し、独自ドメインで運用。Workers＋D1＋R2で構成し、管理画面はCloudflare Accessで保護。個人情報は集めない。" data-en="A digital menu and drink management app for a real bar, opened from a QR code at each seat and served on a custom domain with Workers, D1 and R2. Admin pages sit behind Cloudflare Access and no personal data is collected.">実在のバー向けに、席のQRから開くデジタルメニューとドリンク管理を開発し、独自ドメインで運用。Workers＋D1＋R2で構成し、管理画面はCloudflare Accessで保護。個人情報は集めない。</p>
+          </div>
+          <div class="cap-tech-section">
+            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
+            <div class="tech-tags">
+              <span class="tech-tag">Cloudflare Workers</span>
+              <span class="tech-tag">Hono</span>
+              <span class="tech-tag">D1 / R2 / Drizzle</span>
+              <span class="tech-tag">Zero Trust Access</span>
+            </div>
+            <span class="project-pill">📁 dramlog</span>
           </div>
         </div>
 
         <!-- Card: QuickMarkPDF -->
         <div class="cap-card" data-category="native" style="--card-accent: #f43f5e;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="超高速C++/C#・低レイヤ" data-en="High-Performance Native & Low-Level">超高速C++/C#・低レイヤ</div>
-            <h2 class="cap-title" data-ja="PythonからC++への移植によるPDF高速化" data-en="30x PDF Speedup by Porting from Python to C++">PythonからC++への移植によるPDF高速化</h2>
-            <p class="cap-desc" data-ja="Pythonで作成したPDF注釈・図面処理エンジンを純粋なC++へ完全移植。処理時間を30倍以上高速化し、100ページ超の大判図面を瞬時に一括マーキング処理。" data-en="Ported drawing annotation pipeline from Python to pure modern C++, achieving over 30x performance improvement for processing 100+ page architectural blueprints.">Pythonで作成したPDF注釈・図面処理エンジンを純粋なC++へ完全移植。処理時間を30倍以上高速化し、100ページ超の大判図面を瞬時に一括マーキング処理。</p>
+            <div class="cap-category" data-ja="ネイティブ・低レイヤ" data-en="Native &amp; Low-Level">ネイティブ・低レイヤ</div>
+            <h2 class="cap-title" data-ja="C++製の無料PDF編集アプリを配布" data-en="Free C++ PDF Page Editor, Publicly Released">C++製の無料PDF編集アプリを配布</h2>
+            <p class="cap-desc" data-ja="PDFの結合・分割・並べ替え・回転・画像出力に加え、Mermaidと数式を含むMarkdownのPDF化に対応。Python試作を経てC++17＋WebView2で製品化し、GitHub Releasesで配布。" data-en="Merge, split, reorder, rotate and export PDF pages, plus Markdown-to-PDF with Mermaid and math. Prototyped in Python, shipped in C++17 + WebView2 and distributed on GitHub Releases.">PDFの結合・分割・並べ替え・回転・画像出力に加え、Mermaidと数式を含むMarkdownのPDF化に対応。Python試作を経てC++17＋WebView2で製品化し、GitHub Releasesで配布。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">C++ Porting</span>
-              <span class="tech-tag">PDF Binary Engine</span>
-              <span class="tech-tag">Memory Tuning</span>
+              <span class="tech-tag">C++17</span>
+              <span class="tech-tag">WebView2</span>
+              <span class="tech-tag">PDF / Markdown</span>
+              <span class="tech-tag">GitHub Releases</span>
             </div>
             <span class="project-pill">📁 QuickMarkPDF</span>
           </div>
         </div>
 
-        <!-- Card: QuickFolderSize -->
-        <div class="cap-card" data-category="native" style="--card-accent: #f43f5e;">
+        <!-- Card: QuickImageView -->
+        <div class="cap-card" data-category="native" style="--card-accent: #ec4899;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="超高速C++/C#・低レイヤ" data-en="High-Performance Native & Low-Level">超高速C++/C#・低レイヤ</div>
-            <h2 class="cap-title" data-ja="Win32 API直接制御によるNTFS高速走査" data-en="Direct Win32 API NTFS High-Speed Directory Scan">Win32 API直接制御によるNTFS高速走査</h2>
-            <p class="cap-desc" data-ja="エクスプローラーでは分単位かかる数百GBのディレクトリツリー走査を、Win32 `FindFirstFileExW` / `FILE_ID_BOTH_DIR_INFO` で直接呼び出し、数秒で集計完了。" data-en="Directly invoked Win32 NTFS APIs (FindFirstFileExW / FILE_ID_BOTH_DIR_INFO) to traverse multi-hundred GB disk trees in seconds instead of minutes.">エクスプローラーでは分単位かかる数百GBのディレクトリツリー走査を、Win32 `FindFirstFileExW` / `FILE_ID_BOTH_DIR_INFO` で直接呼び出し、数秒で集計完了。</p>
+            <div class="cap-category" data-ja="ネイティブ・低レイヤ" data-en="Native &amp; Low-Level">ネイティブ・低レイヤ</div>
+            <h2 class="cap-title" data-ja="Qt 6 / QML の軽量画像ビューア兼エディタ" data-en="Qt 6 / QML Image Viewer &amp; Editor">Qt 6 / QML の軽量画像ビューア兼エディタ</h2>
+            <p class="cap-desc" data-ja="閲覧に加えて切り抜き・回転・リサイズ・形式変換ができ、HEIC/AVIF/WebPにも対応。右クリックメニュー統合とコマンドライン変換を備え、GitHub Releasesで配布。" data-en="View, crop, rotate, resize and convert images including HEIC, AVIF and WebP, with Explorer context menu integration and command-line conversion. Distributed on GitHub Releases.">閲覧に加えて切り抜き・回転・リサイズ・形式変換ができ、HEIC/AVIF/WebPにも対応。右クリックメニュー統合とコマンドライン変換を備え、GitHub Releasesで配布。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">Win32 Native API</span>
-              <span class="tech-tag">NTFS Optimization</span>
-              <span class="tech-tag">Multithreading</span>
+              <span class="tech-tag">C++17</span>
+              <span class="tech-tag">Qt 6 / QML</span>
+              <span class="tech-tag">CMake</span>
+              <span class="tech-tag">Windows WIC</span>
             </div>
-            <span class="project-pill">📁 QuickFolderSize</span>
+            <span class="project-pill">📁 QuickImageView</span>
           </div>
         </div>
 
         <!-- Card: QuickNetScan -->
-        <div class="cap-card" data-category="native" style="--card-accent: #f43f5e;">
+        <div class="cap-card" data-category="native" style="--card-accent: #0ea5e9;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="超高速C++/C#・低レイヤ" data-en="High-Performance Native & Low-Level">超高速C++/C#・低レイヤ</div>
-            <h2 class="cap-title" data-ja="Go並行処理によるLAN全機器の瞬時スキャン" data-en="Instant LAN-Wide Device Scan with Go Concurrency">Go並行処理によるLAN全機器の瞬時スキャン</h2>
-            <p class="cap-desc" data-ja="IPレンジをGoのゴルーチンで数百スレッド同時にスキャンし、生存機器のIP・MAC・開放ポート・応答速度を即座に一覧化。Win32 WebView2ホスト＋Go WASM UIを内包した単一EXEで配布し、CIでSHA-256付きリリースを自動生成。" data-en="Sweeps an IP range with hundreds of concurrent Go goroutines and instantly lists live hosts with IP, MAC, open ports and latency. Ships as a single EXE embedding a Win32 WebView2 host and a Go WASM UI, with CI-built releases carrying SHA-256 checksums.">IPレンジをGoのゴルーチンで数百スレッド同時にスキャンし、生存機器のIP・MAC・開放ポート・応答速度を即座に一覧化。Win32 WebView2ホスト＋Go WASM UIを内包した単一EXEで配布し、CIでSHA-256付きリリースを自動生成。</p>
+            <div class="cap-category" data-ja="ネイティブ・低レイヤ" data-en="Native &amp; Low-Level">ネイティブ・低レイヤ</div>
+            <h2 class="cap-title" data-ja="Go並行処理によるLAN機器の高速スキャン" data-en="Fast LAN Device Scan with Go Concurrency">Go並行処理によるLAN機器の高速スキャン</h2>
+            <p class="cap-desc" data-ja="多数のゴルーチンでIPレンジを同時に走査し、機器のIP・MAC・開放ポート・応答速度を一覧化。Go WASMの画面を内蔵した単一EXEを、CIでSHA-256付きでリリース。" data-en="Sweeps IP ranges with many concurrent goroutines and lists IP, MAC, open ports and latency. A single EXE with an embedded Go WASM UI, released by CI with SHA-256 checksums.">多数のゴルーチンでIPレンジを同時に走査し、機器のIP・MAC・開放ポート・応答速度を一覧化。Go WASMの画面を内蔵した単一EXEを、CIでSHA-256付きでリリース。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
               <span class="tech-tag">Go (Goroutines)</span>
-              <span class="tech-tag">Win32 WebView2</span>
               <span class="tech-tag">WebAssembly</span>
+              <span class="tech-tag">Win32 WebView2</span>
               <span class="tech-tag">GitHub Actions</span>
             </div>
             <span class="project-pill">📁 QuickNetScan</span>
           </div>
         </div>
 
-        <!-- Card: udon-db -->
-        <div class="cap-card" data-category="web" style="--card-accent: #10b981;">
+        <!-- Card: QuickDock -->
+        <div class="cap-card" data-category="native" style="--card-accent: #a855f7;">
           <div class="cap-header">
-            <div class="cap-category" data-ja="モダンWeb・SaaS" data-en="Modern Web & Fullstack SaaS">モダンWeb・SaaS</div>
-            <h2 class="cap-title" data-ja="Supabase (東京) × Vercel 実用DB一般公開" data-en="Supabase Tokyo Region & Vercel Public Web App">Supabase (東京) × Vercel 実用DB一般公開</h2>
-            <p class="cap-desc" data-ja="Supabase東京リージョン上にPostgreSQL DBを設計しRLS（行単位セキュリティ）を適用。StreamlitおよびNext.js UIから高速な位置情報付きうどん巡礼アプリを公開。" data-en="Production web application published on Vercel backed by Supabase Tokyo (PostgreSQL with Row Level Security), providing interactive maps and data querying.">Supabase東京リージョン上にPostgreSQL DBを設計しRLS（行単位セキュリティ）を適用。StreamlitおよびNext.js UIから高速な位置情報付きうどん巡礼アプリを公開。</p>
+            <div class="cap-category" data-ja="ネイティブ・低レイヤ" data-en="Native &amp; Low-Level">ネイティブ・低レイヤ</div>
+            <h2 class="cap-title" data-ja="C# (.NET 10) のWindowsフローティングドック" data-en="C# (.NET 10) Floating Dock for Windows">C# (.NET 10) のWindowsフローティングドック</h2>
+            <p class="cap-desc" data-ja="ショートカットをドラッグ＆ドロップで登録し、ホバーで展開して起動する枠なしドック。スタートアップ登録や常に手前表示に対応し、GitHub Releasesで配布。" data-en="A borderless dock: drop shortcuts onto it, hover to expand and click to launch, with run-at-startup and always-on-top options. Distributed on GitHub Releases.">ショートカットをドラッグ＆ドロップで登録し、ホバーで展開して起動する枠なしドック。スタートアップ登録や常に手前表示に対応し、GitHub Releasesで配布。</p>
           </div>
           <div class="cap-tech-section">
             <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
             <div class="tech-tags">
-              <span class="tech-tag">Supabase (PostgreSQL)</span>
-              <span class="tech-tag">Streamlit</span>
-              <span class="tech-tag">Vercel Deploy</span>
-              <span class="tech-tag">RLS Security</span>
-            </div>
-            <span class="project-pill">📁 udon-db</span>
-          </div>
-        </div>
-
-        <!-- Card: agent-loop -->
-        <div class="cap-card" data-category="ai" style="--card-accent: #8b5cf6;">
-          <div class="cap-header">
-            <div class="cap-category" data-ja="AIエージェント・次世代連携" data-en="AI Agents & Autonomous Loops">AIエージェント・次世代連携</div>
-            <h2 class="cap-title" data-ja="自律型AIループエージェント＆TDD自己修復" data-en="Autonomous Self-Healing AI Loop (Ralph Loop)">自律型AIループエージェント＆TDD自己修復</h2>
-            <p class="cap-desc" data-ja="Jestテスト失敗のエラーログをAI自身が解析し、コードを自動修正してテスト再実行する自律ループ（Ralph Loop）を実証。人間の介入なしでバグを自己修復する未来型開発基盤。" data-en="Pioneered autonomous self-healing agent loop where AI agent analyzes Jest test failures, edits failing source files, and iterates until 100% green without human intervention.">Jestテスト失敗のエラーログをAI自身が解析し、コードを自動修正してテスト再実行する自律ループ（Ralph Loop）を実証。人間の介入なしでバグを自己修復する未来型開発基盤。</p>
-          </div>
-          <div class="cap-tech-section">
-            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
-            <div class="tech-tags">
-              <span class="tech-tag">Autonomous Loop</span>
-              <span class="tech-tag">Jest / TDD</span>
-              <span class="tech-tag">TypeScript</span>
-              <span class="tech-tag">Ralph Loop</span>
-            </div>
-            <span class="project-pill">📁 agent-loop-demo</span>
-          </div>
-        </div>
-
-        <!-- Card: auto-window -->
-        <div class="cap-card" data-category="rpa" style="--card-accent: #f59e0b;">
-          <div class="cap-header">
-            <div class="cap-category" data-ja="脱商用RPA・ハイパー自動化" data-en="Custom Hyper-Automation & RPA">脱商用RPA・ハイパー自動化</div>
-            <h2 class="cap-title" data-ja="内製RPA：pywinauto × Playwright から C# (.NET 10) へ" data-en="In-house RPA: from pywinauto & Playwright to C# (.NET 10)">内製RPA：pywinauto × Playwright から C# (.NET 10) へ</h2>
-            <p class="cap-desc" data-ja="年間ライセンス費数百万円の商用RPAを排除。Windowsデスクトップ画面のボタン押し・値入力とブラウザ自動操作をシームレスに連携した完全内製RPA。2026年12月にC# (.NET 10)へ全面移行し、UI Automation 3（FlaUI）とChrome DevTools Protocolの自動判別、AIエージェント向けMCPサーバーを内蔵。" data-en="Cost-free in-house hyper-automation framework eliminating expensive commercial RPA licenses, bridging Windows UI Automation with headless Playwright web scraping. Fully migrated to C# (.NET 10) in Dec 2026 with auto-selected UI Automation 3 (FlaUI) / Chrome DevTools Protocol and a built-in MCP server for AI agents.">年間ライセンス費数百万円の商用RPAを排除。Windowsデスクトップ画面のボタン押し・値入力とブラウザ自動操作をシームレスに連携した完全内製RPA。2026年12月にC# (.NET 10)へ全面移行し、UI Automation 3（FlaUI）とChrome DevTools Protocolの自動判別、AIエージェント向けMCPサーバーを内蔵。</p>
-          </div>
-          <div class="cap-tech-section">
-            <div class="tech-title" data-ja="活用スキル" data-en="Technologies">活用スキル</div>
-            <div class="tech-tags">
-              <span class="tech-tag">pywinauto</span>
-              <span class="tech-tag">Playwright</span>
-              <span class="tech-tag">pywebview</span>
-              <span class="tech-tag">Windows UIA</span>
               <span class="tech-tag">C# (.NET 10)</span>
-              <span class="tech-tag">FlaUI (UIA3)</span>
-              <span class="tech-tag">CDP</span>
-              <span class="tech-tag">MCP Server</span>
+              <span class="tech-tag">WinForms</span>
+              <span class="tech-tag">Windows Shell</span>
             </div>
-            <span class="project-pill">📁 auto-window</span>
+            <span class="project-pill">📁 QuickDock</span>
           </div>
         </div>
 
@@ -2391,11 +2389,11 @@
         sec_cards_title: "🏆 6大中核ケイパビリティ領域 (Core Capabilities)",
         sec_cards_badge: "17の代表的解決実績",
         tab_all: "✨ すべて表示",
-        tab_infra: "🌐 自宅NAS・クラウド",
+        tab_infra: "🌐 サーバー・インフラ",
         tab_dx: "🏢 業務基盤DX・EDI",
-        tab_native: "⚡ 超高速C++/C#",
+        tab_native: "⚡ ネイティブ (C++/C#/Go)",
         tab_web: "💻 モダンWeb・SaaS",
-        tab_ai: "🤖 自律AIエージェント",
+        tab_ai: "🤖 AI連携・MCP",
         tab_rpa: "🚀 脱商用RPA・自動化",
         sec_tech_title: "🛠️ 技術スタック時系列習得・導入マップ (Technology Acquisition Matrix)",
         sec_tech_badge: "技術視点・初導入タイミング体系化",
@@ -2448,11 +2446,11 @@
         sec_cards_title: "🏆 Core Engineering Capabilities",
         sec_cards_badge: "17 Key Engineering Achievements",
         tab_all: "✨ Show All",
-        tab_infra: "🌐 Self-Hosted Cloud",
+        tab_infra: "🌐 Servers & Infra",
         tab_dx: "🏢 Enterprise DX & EDI",
-        tab_native: "⚡ High-Perf C++/C#",
+        tab_native: "⚡ Native (C++/C#/Go)",
         tab_web: "💻 Modern Web & SaaS",
-        tab_ai: "🤖 Autonomous AI",
+        tab_ai: "🤖 AI & MCP",
         tab_rpa: "🚀 Hyper-Automation",
         sec_tech_title: "🛠️ Technology Acquisition Timeline Matrix",
         sec_tech_badge: "Chronological First-Adoption Mapping",
