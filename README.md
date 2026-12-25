@@ -6,16 +6,16 @@
 
 ## 🌐 Live Interactive Dashboard / 公開ダッシュボード
 👉 **[https://maktak-105.github.io/myskill-manage/](https://maktak-105.github.io/myskill-manage/)**  
-*(A responsive, interactive single-page dashboard featuring instant search across all 64 projects, category filtering, chronological tech matrices, and bilingual support.)*
+*(A responsive, interactive single-page dashboard featuring instant search across all 70 projects, category filtering, chronological tech matrices, and bilingual support.)*
 
 ---
 
 ## 🇯🇵 概要 (Japanese)
 
-本リポジトリは、開発者が約9ヶ月間（2026年3月〜12月）で手掛けた**全64プロジェクト**を自動走査・解析し、月別の技術スタック習得履歴、6大中核ケイパビリティ領域、および成果物マトリクスを一元管理・可視化するためのポートフォリオ基盤です。
+本リポジトリは、開発者が約9ヶ月間（2026年3月〜12月）で手掛けた**全70プロジェクト**を自動走査・解析し、月別の技術スタック習得履歴、6大中核ケイパビリティ領域、および成果物マトリクスを一元管理・可視化するためのポートフォリオ基盤です。
 
 ### 📊 全体サマリー
-- **総開発プロジェクト数**: 64 プロジェクト
+- **総開発プロジェクト数**: 70 プロジェクト
 - **駆使・習得言語**: 15 言語（Python, TypeScript, JavaScript, C++, C#, Rust, Go, Java, PHP, Kotlin, Zig, Gleam, PowerShell, SQL, Markdown）
 - **総 Git コミット数**: 1,780+ コミット
 - **6大中核ケイパビリティ領域**:
@@ -37,10 +37,10 @@
 
 ## 🇺🇸 Overview (English)
 
-This repository serves as a unified engineering portfolio and capability tracking platform, automatically analyzing **64 projects** developed over a 9-month period (March — December 2026). It visualizes technology adoption timelines, core capability domains, and project metrics.
+This repository serves as a unified engineering portfolio and capability tracking platform, automatically analyzing **70 projects** developed over a 9-month period (March — December 2026). It visualizes technology adoption timelines, core capability domains, and project metrics.
 
 ### 📊 Overall Highlights
-- **Total Projects**: 64 Production & R&D projects
+- **Total Projects**: 70 Production & R&D projects
 - **Core Languages**: 15 Languages (Python, TypeScript, JavaScript, C++, C#, Rust, Go, Java, PHP, Kotlin, Zig, Gleam, PowerShell, SQL, Markdown)
 - **Total Commits**: 1,780+ Git commits
 - **6 Core Engineering Capability Domains**:
